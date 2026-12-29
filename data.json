@@ -1,18 +1,9 @@
 {
-  "updatedAt": "2026-12-29T05:26:05.473Z",
+  "updatedAt": "2026-12-29T19:27:50.203Z",
   "category": "Music",
   "countries": 20,
   "count": 400,
   "items": [
-    {
-      "id": "vpx3xSFXfSo",
-      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
-      "channelTitle": "Travis Scott",
-      "thumbnail": "https://i.ytimg.com/vi/vpx3xSFXfSo/hqdefault.jpg",
-      "duration": "PT5M23S",
-      "publishedAt": "2026-12-23T20:00:07Z",
-      "region": "US"
-    },
     {
       "id": "3Wa68E2ZtnY",
       "title": "Rod Wave - Heaven or Hell (Official Video)",
@@ -29,6 +20,15 @@
       "thumbnail": "https://i.ytimg.com/vi/aS5KnnQosKY/hqdefault.jpg",
       "duration": "PT2M33S",
       "publishedAt": "2026-12-22T00:31:24Z",
+      "region": "US"
+    },
+    {
+      "id": "vpx3xSFXfSo",
+      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+      "channelTitle": "Travis Scott",
+      "thumbnail": "https://i.ytimg.com/vi/vpx3xSFXfSo/hqdefault.jpg",
+      "duration": "PT5M23S",
+      "publishedAt": "2026-12-23T20:00:07Z",
       "region": "US"
     },
     {
@@ -86,21 +86,21 @@
       "region": "US"
     },
     {
-      "id": "YtQfjSscRZA",
-      "title": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - DMX (OLIVIA LA FLAKA 2) [Official Video]",
-      "channelTitle": "Natanael Cano",
-      "thumbnail": "https://i.ytimg.com/vi/YtQfjSscRZA/hqdefault.jpg",
-      "duration": "PT4M54S",
-      "publishedAt": "2026-12-18T00:00:07Z",
-      "region": "US"
-    },
-    {
       "id": "n9pLvDKo62g",
       "title": "Polo G - Back In Chicago (Official Video)",
       "channelTitle": "Polo G",
       "thumbnail": "https://i.ytimg.com/vi/n9pLvDKo62g/hqdefault.jpg",
       "duration": "PT2M45S",
       "publishedAt": "2026-12-25T19:00:10Z",
+      "region": "US"
+    },
+    {
+      "id": "YtQfjSscRZA",
+      "title": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - DMX (OLIVIA LA FLAKA 2) [Official Video]",
+      "channelTitle": "Natanael Cano",
+      "thumbnail": "https://i.ytimg.com/vi/YtQfjSscRZA/hqdefault.jpg",
+      "duration": "PT4M54S",
+      "publishedAt": "2026-12-18T00:00:07Z",
       "region": "US"
     },
     {
@@ -113,21 +113,21 @@
       "region": "US"
     },
     {
-      "id": "DiV7ffrd4mo",
-      "title": "KEM - Be Mine For Christmas feat. Ledisi (Official Lyric Video)",
-      "channelTitle": "KEMTV",
-      "thumbnail": "https://i.ytimg.com/vi/DiV7ffrd4mo/hqdefault.jpg",
-      "duration": "PT4M17S",
-      "publishedAt": "2026-12-18T18:08:20Z",
-      "region": "US"
-    },
-    {
       "id": "bUCfmTZ5PhA",
       "title": "VonOff1700 - Rn (Official Video)",
       "channelTitle": "VonOff1700",
       "thumbnail": "https://i.ytimg.com/vi/bUCfmTZ5PhA/hqdefault.jpg",
       "duration": "PT1M53S",
       "publishedAt": "2026-12-22T20:00:14Z",
+      "region": "US"
+    },
+    {
+      "id": "DiV7ffrd4mo",
+      "title": "KEM - Be Mine For Christmas feat. Ledisi (Official Lyric Video)",
+      "channelTitle": "KEMTV",
+      "thumbnail": "https://i.ytimg.com/vi/DiV7ffrd4mo/hqdefault.jpg",
+      "duration": "PT4M17S",
+      "publishedAt": "2026-12-18T18:08:20Z",
       "region": "US"
     },
     {
@@ -158,21 +158,21 @@
       "region": "US"
     },
     {
+      "id": "bGoTQ0HSUjs",
+      "title": "Hurricane Wisdom - NIL (Official Music Video)",
+      "channelTitle": "Hurricane Wisdom",
+      "thumbnail": "https://i.ytimg.com/vi/bGoTQ0HSUjs/hqdefault.jpg",
+      "duration": "PT2M",
+      "publishedAt": "2026-12-25T23:41:13Z",
+      "region": "US"
+    },
+    {
       "id": "xwPgWT-bgLE",
       "title": "Happier",
       "channelTitle": "Marshmello - Topic",
       "thumbnail": "https://i.ytimg.com/vi/xwPgWT-bgLE/hqdefault.jpg",
       "duration": "PT3M35S",
       "publishedAt": "2026-12-22T09:08:59Z",
-      "region": "US"
-    },
-    {
-      "id": "Q0OmqicxbPU",
-      "title": "Michael Bublé - Silent Night | Live at the Vatican (2025)",
-      "channelTitle": "Michael Bublé",
-      "thumbnail": "https://i.ytimg.com/vi/Q0OmqicxbPU/hqdefault.jpg",
-      "duration": "PT4M15S",
-      "publishedAt": "2026-12-18T16:00:38Z",
       "region": "US"
     },
     {
@@ -203,12 +203,30 @@
       "region": "IN"
     },
     {
+      "id": "113i_R6bmzM",
+      "title": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
+      "channelTitle": "T-Series",
+      "thumbnail": "https://i.ytimg.com/vi/113i_R6bmzM/hqdefault.jpg",
+      "duration": "PT5M17S",
+      "publishedAt": "2026-12-26T08:27:32Z",
+      "region": "IN"
+    },
+    {
       "id": "3ZiIDp7GfUE",
       "title": "#Video | लसरलS राजा जी | Power Star #Pawan Singh | Lasral Raja Ji | New Bhojpuri Song 2026",
       "channelTitle": "Araddhya Music Zone",
       "thumbnail": "https://i.ytimg.com/vi/3ZiIDp7GfUE/hqdefault.jpg",
       "duration": "PT3M29S",
       "publishedAt": "2026-12-23T01:00:25Z",
+      "region": "IN"
+    },
+    {
+      "id": "yP5K5CTE-Qk",
+      "title": "New Year Special #VIDEO | #Raushan Rohi | 2027 में जलवा जारी रहतौ | #Srishti Bharti | Maghi Song",
+      "channelTitle": "Raushan Rohi Entertainment",
+      "thumbnail": "https://i.ytimg.com/vi/yP5K5CTE-Qk/hqdefault.jpg",
+      "duration": "PT3M39S",
+      "publishedAt": "2026-12-24T11:31:07Z",
       "region": "IN"
     },
     {
@@ -230,30 +248,21 @@
       "region": "IN"
     },
     {
-      "id": "113i_R6bmzM",
-      "title": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
-      "channelTitle": "T-Series",
-      "thumbnail": "https://i.ytimg.com/vi/113i_R6bmzM/hqdefault.jpg",
-      "duration": "PT5M17S",
-      "publishedAt": "2026-12-26T08:27:32Z",
-      "region": "IN"
-    },
-    {
-      "id": "yP5K5CTE-Qk",
-      "title": "New Year Special #VIDEO | #Raushan Rohi | 2027 में जलवा जारी रहतौ | #Srishti Bharti | Maghi Song",
-      "channelTitle": "Raushan Rohi Entertainment",
-      "thumbnail": "https://i.ytimg.com/vi/yP5K5CTE-Qk/hqdefault.jpg",
-      "duration": "PT3M39S",
-      "publishedAt": "2026-12-24T11:31:07Z",
-      "region": "IN"
-    },
-    {
       "id": "zk1kruCMf_o",
       "title": "#Video |  ए पहुना | #Khesari Lal Yadav |Pari Pandey|  A Pahuna | New Bhojpuri Song 2026",
       "channelTitle": "Khesari Music World",
       "thumbnail": "https://i.ytimg.com/vi/zk1kruCMf_o/hqdefault.jpg",
       "duration": "PT3M49S",
       "publishedAt": "2026-12-22T01:00:10Z",
+      "region": "IN"
+    },
+    {
+      "id": "0fiyxl-rGGo",
+      "title": "#Video | #नथुनी बेच के राइफल खरीदबै | #Chanda Raj | #Nathuni Bech Ke Raifal Kharidbe | #MaghiSong ",
+      "channelTitle": "Chanda Raj Official",
+      "thumbnail": "https://i.ytimg.com/vi/0fiyxl-rGGo/hqdefault.jpg",
+      "duration": "PT3M7S",
+      "publishedAt": "2026-12-27T10:30:06Z",
       "region": "IN"
     },
     {
@@ -275,12 +284,12 @@
       "region": "IN"
     },
     {
-      "id": "78iVnV4HU9Y",
-      "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
-      "channelTitle": "Karan Aujla",
-      "thumbnail": "https://i.ytimg.com/vi/78iVnV4HU9Y/hqdefault.jpg",
-      "duration": "PT3M5S",
-      "publishedAt": "2026-12-16T12:31:16Z",
+      "id": "unrCOPsPP7E",
+      "title": "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar",
+      "channelTitle": "T-Series",
+      "thumbnail": "https://i.ytimg.com/vi/unrCOPsPP7E/hqdefault.jpg",
+      "duration": "PT3M20S",
+      "publishedAt": "2026-12-26T12:51:57Z",
       "region": "IN"
     },
     {
@@ -293,15 +302,6 @@
       "region": "IN"
     },
     {
-      "id": "7ojlKE4IiLo",
-      "title": "#Video | पटना जाम करबा का | #Sona Singh | Patna Jam Karba Ka | New Bhojpuri Song 2027",
-      "channelTitle": "Annapurna Films",
-      "thumbnail": "https://i.ytimg.com/vi/7ojlKE4IiLo/hqdefault.jpg",
-      "duration": "PT4M28S",
-      "publishedAt": "2026-12-13T01:00:13Z",
-      "region": "IN"
-    },
-    {
       "id": "oP6HMRWk7io",
       "title": "#VIDEO | बियर के बोतल | #Khesari Lal Yadav & Appi Prathi | Bear Ke Botal | New Year Song 2027",
       "channelTitle": "Khesari Music World",
@@ -311,12 +311,21 @@
       "region": "IN"
     },
     {
-      "id": "unrCOPsPP7E",
-      "title": "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar",
-      "channelTitle": "T-Series",
-      "thumbnail": "https://i.ytimg.com/vi/unrCOPsPP7E/hqdefault.jpg",
-      "duration": "PT3M20S",
-      "publishedAt": "2026-12-26T12:51:57Z",
+      "id": "78iVnV4HU9Y",
+      "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
+      "channelTitle": "Karan Aujla",
+      "thumbnail": "https://i.ytimg.com/vi/78iVnV4HU9Y/hqdefault.jpg",
+      "duration": "PT3M5S",
+      "publishedAt": "2026-12-16T12:31:16Z",
+      "region": "IN"
+    },
+    {
+      "id": "7ojlKE4IiLo",
+      "title": "#Video | पटना जाम करबा का | #Sona Singh | Patna Jam Karba Ka | New Bhojpuri Song 2027",
+      "channelTitle": "Annapurna Films",
+      "thumbnail": "https://i.ytimg.com/vi/7ojlKE4IiLo/hqdefault.jpg",
+      "duration": "PT4M28S",
+      "publishedAt": "2026-12-13T01:00:13Z",
       "region": "IN"
     },
     {
@@ -329,24 +338,6 @@
       "region": "IN"
     },
     {
-      "id": "Wr_XEPPFhvs",
-      "title": "#Video | सड़िया उतार देबे लS | #Pramod Premi Yadav | Sadiya | Apdated Biharan | Bhojpuri Song New",
-      "channelTitle": "Jiya Music World",
-      "thumbnail": "https://i.ytimg.com/vi/Wr_XEPPFhvs/hqdefault.jpg",
-      "duration": "PT3M7S",
-      "publishedAt": "2026-12-20T03:03:09Z",
-      "region": "IN"
-    },
-    {
-      "id": "0brYPlEEO5g",
-      "title": "#Video - यरवा साला | #Aashish Yadav & #Khushi Kakkar | Yarwa Sala | New Magahi Song 2027",
-      "channelTitle": "Shiva Films",
-      "thumbnail": "https://i.ytimg.com/vi/0brYPlEEO5g/hqdefault.jpg",
-      "duration": "PT3M59S",
-      "publishedAt": "2026-12-21T01:00:09Z",
-      "region": "IN"
-    },
-    {
       "id": "0ULFtirfkqY",
       "title": "#Video | Power Star #Pawan Singh | Ae Raja | #Akanksha Puri | ए राजा | Shivani Singh | Bhojpuri Song",
       "channelTitle": "Aadishakti Films",
@@ -356,12 +347,21 @@
       "region": "IN"
     },
     {
-      "id": "0fiyxl-rGGo",
-      "title": "#Video | #नथुनी बेच के राइफल खरीदबै | #Chanda Raj | #Nathuni Bech Ke Raifal Kharidbe | #MaghiSong ",
-      "channelTitle": "Chanda Raj Official",
-      "thumbnail": "https://i.ytimg.com/vi/0fiyxl-rGGo/hqdefault.jpg",
+      "id": "Wr_XEPPFhvs",
+      "title": "#Video | सड़िया उतार देबे लS | #Pramod Premi Yadav | Sadiya | Apdated Biharan | Bhojpuri Song New",
+      "channelTitle": "Jiya Music World",
+      "thumbnail": "https://i.ytimg.com/vi/Wr_XEPPFhvs/hqdefault.jpg",
       "duration": "PT3M7S",
-      "publishedAt": "2026-12-27T10:30:06Z",
+      "publishedAt": "2026-12-20T03:03:09Z",
+      "region": "IN"
+    },
+    {
+      "id": "q9ui8d9XsAQ",
+      "title": "Pardesi Pardesi Jana Nahi - Lyrical | Raja Hindustani | 90's Evergreen Hindi Songs | Aamir, Karisma",
+      "channelTitle": "90s Nostalgia Hindi",
+      "thumbnail": "https://i.ytimg.com/vi/q9ui8d9XsAQ/hqdefault.jpg",
+      "duration": "PT7M25S",
+      "publishedAt": "2026-12-26T05:30:11Z",
       "region": "IN"
     },
     {
@@ -437,12 +437,12 @@
       "region": "GB"
     },
     {
-      "id": "Q_CHC6WzwHM",
-      "title": "STAYING RELEVANT & FLORRIE BARK - CHRISTMASSY OFFICIAL MUSIC VIDEO (EXTENDED VERSION)",
-      "channelTitle": "Staying Relevant",
-      "thumbnail": "https://i.ytimg.com/vi/Q_CHC6WzwHM/hqdefault.jpg",
-      "duration": "PT3M55S",
-      "publishedAt": "2026-12-18T06:00:09Z",
+      "id": "1Zn-4LO6PwY",
+      "title": "Jamie Miller - Babydoll (Lyrics)",
+      "channelTitle": "Aquarius Music",
+      "thumbnail": "https://i.ytimg.com/vi/1Zn-4LO6PwY/hqdefault.jpg",
+      "duration": "PT2M59S",
+      "publishedAt": "2026-12-27T16:00:17Z",
       "region": "GB"
     },
     {
@@ -455,75 +455,12 @@
       "region": "GB"
     },
     {
-      "id": "IJWy1CBVeAk",
-      "title": "Shakin' Stevens - Merry Christmas Everyone (Lyrics in German and English)",
-      "channelTitle": "ShakinStevensVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/IJWy1CBVeAk/hqdefault.jpg",
-      "duration": "PT3M39S",
-      "publishedAt": "2026-12-11T10:22:55Z",
-      "region": "GB"
-    },
-    {
-      "id": "HsJEpOH20SU",
-      "title": "O Holy Night 🎄 | Beautiful Irish Celtic Christmas Carol | Gaelic Whispers",
-      "channelTitle": "Gaelic Whispers",
-      "thumbnail": "https://i.ytimg.com/vi/HsJEpOH20SU/hqdefault.jpg",
-      "duration": "PT5M59S",
-      "publishedAt": "2026-12-14T09:17:58Z",
-      "region": "GB"
-    },
-    {
-      "id": "ZpCegSZwM7s",
-      "title": "Squash - Shame On You (FDO) | Official Music Video",
-      "channelTitle": "Squash",
-      "thumbnail": "https://i.ytimg.com/vi/ZpCegSZwM7s/hqdefault.jpg",
-      "duration": "PT3M44S",
-      "publishedAt": "2026-12-17T00:05:31Z",
-      "region": "GB"
-    },
-    {
-      "id": "aquyBAjxoS8",
-      "title": "Diana Matei x Costel Biju - Se distreaza sefele (Video Oficial)",
-      "channelTitle": "Diana Matei",
-      "thumbnail": "https://i.ytimg.com/vi/aquyBAjxoS8/hqdefault.jpg",
-      "duration": "PT2M57S",
-      "publishedAt": "2026-12-19T19:40:13Z",
-      "region": "GB"
-    },
-    {
-      "id": "HWVF5TjFNVY",
-      "title": "José Feliciano - Feliz Navidad (Letra/Lyrics)",
-      "channelTitle": "Creative Chaos",
-      "thumbnail": "https://i.ytimg.com/vi/HWVF5TjFNVY/hqdefault.jpg",
-      "duration": "PT3M3S",
-      "publishedAt": "2026-12-12T14:00:13Z",
-      "region": "GB"
-    },
-    {
-      "id": "8O3CiZvvzwQ",
-      "title": "Kasst 8 - Whys That? (Music Video)",
-      "channelTitle": "Kasst",
-      "thumbnail": "https://i.ytimg.com/vi/8O3CiZvvzwQ/hqdefault.jpg",
-      "duration": "PT2M54S",
-      "publishedAt": "2026-12-24T21:07:53Z",
-      "region": "GB"
-    },
-    {
-      "id": "1Zn-4LO6PwY",
-      "title": "Jamie Miller - Babydoll (Lyrics)",
-      "channelTitle": "Aquarius Music",
-      "thumbnail": "https://i.ytimg.com/vi/1Zn-4LO6PwY/hqdefault.jpg",
-      "duration": "PT2M59S",
-      "publishedAt": "2026-12-27T16:00:17Z",
-      "region": "GB"
-    },
-    {
-      "id": "7x3HUWWym3I",
-      "title": "FERO FT. SARDI MNERI - TRANDOFILE",
-      "channelTitle": "FERO",
-      "thumbnail": "https://i.ytimg.com/vi/7x3HUWWym3I/hqdefault.jpg",
-      "duration": "PT2M16S",
-      "publishedAt": "2026-12-24T12:00:07Z",
+      "id": "Q_CHC6WzwHM",
+      "title": "STAYING RELEVANT & FLORRIE BARK - CHRISTMASSY OFFICIAL MUSIC VIDEO (EXTENDED VERSION)",
+      "channelTitle": "Staying Relevant",
+      "thumbnail": "https://i.ytimg.com/vi/Q_CHC6WzwHM/hqdefault.jpg",
+      "duration": "PT3M55S",
+      "publishedAt": "2026-12-18T06:00:09Z",
       "region": "GB"
     },
     {
@@ -536,12 +473,75 @@
       "region": "GB"
     },
     {
+      "id": "IJWy1CBVeAk",
+      "title": "Shakin' Stevens - Merry Christmas Everyone (Lyrics in German and English)",
+      "channelTitle": "ShakinStevensVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/IJWy1CBVeAk/hqdefault.jpg",
+      "duration": "PT3M39S",
+      "publishedAt": "2026-12-11T10:22:55Z",
+      "region": "GB"
+    },
+    {
+      "id": "Vf-WdBjPmnw",
+      "title": "Don Omar - Danza Kuduro Remix",
+      "channelTitle": "Mohib Beats",
+      "thumbnail": "https://i.ytimg.com/vi/Vf-WdBjPmnw/hqdefault.jpg",
+      "duration": "PT5M18S",
+      "publishedAt": "2026-12-06T15:00:24Z",
+      "region": "GB"
+    },
+    {
+      "id": "7x3HUWWym3I",
+      "title": "FERO FT. SARDI MNERI - TRANDOFILE",
+      "channelTitle": "FERO",
+      "thumbnail": "https://i.ytimg.com/vi/7x3HUWWym3I/hqdefault.jpg",
+      "duration": "PT2M16S",
+      "publishedAt": "2026-12-24T12:00:07Z",
+      "region": "GB"
+    },
+    {
+      "id": "HsJEpOH20SU",
+      "title": "O Holy Night 🎄 | Beautiful Irish Celtic Christmas Carol | Gaelic Whispers",
+      "channelTitle": "Gaelic Whispers",
+      "thumbnail": "https://i.ytimg.com/vi/HsJEpOH20SU/hqdefault.jpg",
+      "duration": "PT5M59S",
+      "publishedAt": "2026-12-14T09:17:58Z",
+      "region": "GB"
+    },
+    {
+      "id": "8O3CiZvvzwQ",
+      "title": "Kasst 8 - Whys That? (Music Video)",
+      "channelTitle": "Kasst",
+      "thumbnail": "https://i.ytimg.com/vi/8O3CiZvvzwQ/hqdefault.jpg",
+      "duration": "PT2M54S",
+      "publishedAt": "2026-12-24T21:07:53Z",
+      "region": "GB"
+    },
+    {
+      "id": "aquyBAjxoS8",
+      "title": "Diana Matei x Costel Biju - Se distreaza sefele (Video Oficial)",
+      "channelTitle": "Diana Matei",
+      "thumbnail": "https://i.ytimg.com/vi/aquyBAjxoS8/hqdefault.jpg",
+      "duration": "PT2M57S",
+      "publishedAt": "2026-12-19T19:40:13Z",
+      "region": "GB"
+    },
+    {
       "id": "B-_vmMBtmu8",
       "title": "Florin Cercel - Ciumidesc [Videoclip Oficial] 2026",
       "channelTitle": "FLORIN CERCEL",
       "thumbnail": "https://i.ytimg.com/vi/B-_vmMBtmu8/hqdefault.jpg",
       "duration": "PT2M31S",
       "publishedAt": "2026-12-24T10:00:08Z",
+      "region": "GB"
+    },
+    {
+      "id": "ZpCegSZwM7s",
+      "title": "Squash - Shame On You (FDO) | Official Music Video",
+      "channelTitle": "Squash",
+      "thumbnail": "https://i.ytimg.com/vi/ZpCegSZwM7s/hqdefault.jpg",
+      "duration": "PT3M44S",
+      "publishedAt": "2026-12-17T00:05:31Z",
       "region": "GB"
     },
     {
@@ -644,6 +644,15 @@
       "region": "CA"
     },
     {
+      "id": "93STSN6dtF0",
+      "title": "3 Times (feat. Sun.E Rai)",
+      "channelTitle": "a.s. kullar - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/93STSN6dtF0/hqdefault.jpg",
+      "duration": "PT3M51S",
+      "publishedAt": "2026-12-28T06:07:39Z",
+      "region": "CA"
+    },
+    {
       "id": "OjR0xq1_KYc",
       "title": "Cupidon – Billy & Jimmy (Part 3 & 4) [Clip Officiel]",
       "channelTitle": "Cupidon LV",
@@ -680,21 +689,21 @@
       "region": "CA"
     },
     {
+      "id": "ApH9BhXaJrk",
+      "title": "Rema & Wizkid - Feel Alright",
+      "channelTitle": "Rema",
+      "thumbnail": "https://i.ytimg.com/vi/ApH9BhXaJrk/hqdefault.jpg",
+      "duration": "PT3M52S",
+      "publishedAt": "2026-12-26T15:00:09Z",
+      "region": "CA"
+    },
+    {
       "id": "4ZZ5oRgF5qw",
       "title": "STT- Navaan Sandhu | Bajwa | Rxtro ( Official Music Video )",
       "channelTitle": "Navaan Sandhu",
       "thumbnail": "https://i.ytimg.com/vi/4ZZ5oRgF5qw/hqdefault.jpg",
       "duration": "PT4M10S",
       "publishedAt": "2026-12-11T05:41:26Z",
-      "region": "CA"
-    },
-    {
-      "id": "K02Jpxrm_UI",
-      "title": "🎬🎵  | Magical Prague at Christmas | Original Christmas Song – Memento Pulse",
-      "channelTitle": "Memento Pulse",
-      "thumbnail": "https://i.ytimg.com/vi/K02Jpxrm_UI/hqdefault.jpg",
-      "duration": "PT4M30S",
-      "publishedAt": "2026-12-12T11:00:06Z",
       "region": "CA"
     },
     {
@@ -707,21 +716,12 @@
       "region": "CA"
     },
     {
-      "id": "ApH9BhXaJrk",
-      "title": "Rema & Wizkid - Feel Alright",
-      "channelTitle": "Rema",
-      "thumbnail": "https://i.ytimg.com/vi/ApH9BhXaJrk/hqdefault.jpg",
-      "duration": "PT3M52S",
-      "publishedAt": "2026-12-26T15:00:09Z",
-      "region": "CA"
-    },
-    {
-      "id": "C0wD-cPkOjo",
-      "title": "Racin' to the Grave",
-      "channelTitle": "Hunter Root - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/C0wD-cPkOjo/hqdefault.jpg",
-      "duration": "PT3M37S",
-      "publishedAt": "2026-12-17T10:01:54Z",
+      "id": "K02Jpxrm_UI",
+      "title": "🎬🎵  | Magical Prague at Christmas | Original Christmas Song – Memento Pulse",
+      "channelTitle": "Memento Pulse",
+      "thumbnail": "https://i.ytimg.com/vi/K02Jpxrm_UI/hqdefault.jpg",
+      "duration": "PT4M30S",
+      "publishedAt": "2026-12-12T11:00:06Z",
       "region": "CA"
     },
     {
@@ -779,21 +779,21 @@
       "region": "AU"
     },
     {
-      "id": "6hOdnQeIovM",
-      "title": "Céline Dion - Happy Xmas (War Is Over) (Official Lyric Video)",
-      "channelTitle": "CelineDionVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/6hOdnQeIovM/hqdefault.jpg",
-      "duration": "PT4M14S",
-      "publishedAt": "2026-12-14T08:00:32Z",
-      "region": "AU"
-    },
-    {
       "id": "OZsEX6C9djo",
       "title": "O.M - FA FA FA Official Video Song | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai Abhyankkar",
       "channelTitle": "Divo Music",
       "thumbnail": "https://i.ytimg.com/vi/OZsEX6C9djo/hqdefault.jpg",
       "duration": "PT2M55S",
       "publishedAt": "2026-12-22T09:30:38Z",
+      "region": "AU"
+    },
+    {
+      "id": "6hOdnQeIovM",
+      "title": "Céline Dion - Happy Xmas (War Is Over) (Official Lyric Video)",
+      "channelTitle": "CelineDionVEVO",
+      "thumbnail": "https://i.ytimg.com/vi/6hOdnQeIovM/hqdefault.jpg",
+      "duration": "PT4M14S",
+      "publishedAt": "2026-12-14T08:00:32Z",
       "region": "AU"
     },
     {
@@ -806,21 +806,21 @@
       "region": "AU"
     },
     {
-      "id": "Q0OmqicxbPU",
-      "title": "Michael Bublé - Silent Night | Live at the Vatican (2025)",
-      "channelTitle": "Michael Bublé",
-      "thumbnail": "https://i.ytimg.com/vi/Q0OmqicxbPU/hqdefault.jpg",
-      "duration": "PT4M15S",
-      "publishedAt": "2026-12-18T16:00:38Z",
-      "region": "AU"
-    },
-    {
       "id": "0yrBnQjpEcc",
       "title": "Tìm Em - Quốc Thiên ft. HNGLE | Live Concert SKYNOTE 2026",
       "channelTitle": "Quốc Thiên Official",
       "thumbnail": "https://i.ytimg.com/vi/0yrBnQjpEcc/hqdefault.jpg",
       "duration": "PT4M37S",
       "publishedAt": "2026-12-17T13:09:59Z",
+      "region": "AU"
+    },
+    {
+      "id": "Q0OmqicxbPU",
+      "title": "Michael Bublé - Silent Night | Live at the Vatican (2025)",
+      "channelTitle": "Michael Bublé",
+      "thumbnail": "https://i.ytimg.com/vi/Q0OmqicxbPU/hqdefault.jpg",
+      "duration": "PT4M15S",
+      "publishedAt": "2026-12-18T16:00:38Z",
       "region": "AU"
     },
     {
@@ -842,6 +842,15 @@
       "region": "AU"
     },
     {
+      "id": "-RL8tvUjMP8",
+      "title": "Sheryl Crow & Eric Clapton – Tulsa Time | Crossroads Guitar Festival 2007 (Official Live)",
+      "channelTitle": "Eric Clapton's Crossroads Guitar Festival",
+      "thumbnail": "https://i.ytimg.com/vi/-RL8tvUjMP8/hqdefault.jpg",
+      "duration": "PT6M46S",
+      "publishedAt": "2026-12-08T16:59:34Z",
+      "region": "AU"
+    },
+    {
       "id": "NHG-O1kxP_0",
       "title": "Michael Bublé - Have Yourself a Merry Little Christmas (Official Lyric Video)",
       "channelTitle": "Michael Bublé",
@@ -860,12 +869,21 @@
       "region": "AU"
     },
     {
-      "id": "-RL8tvUjMP8",
-      "title": "Sheryl Crow & Eric Clapton – Tulsa Time | Crossroads Guitar Festival 2007 (Official Live)",
-      "channelTitle": "Eric Clapton's Crossroads Guitar Festival",
-      "thumbnail": "https://i.ytimg.com/vi/-RL8tvUjMP8/hqdefault.jpg",
-      "duration": "PT6M46S",
-      "publishedAt": "2026-12-08T16:59:34Z",
+      "id": "Vf-WdBjPmnw",
+      "title": "Don Omar - Danza Kuduro Remix",
+      "channelTitle": "Mohib Beats",
+      "thumbnail": "https://i.ytimg.com/vi/Vf-WdBjPmnw/hqdefault.jpg",
+      "duration": "PT5M18S",
+      "publishedAt": "2026-12-06T15:00:24Z",
+      "region": "AU"
+    },
+    {
+      "id": "unrCOPsPP7E",
+      "title": "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar",
+      "channelTitle": "T-Series",
+      "thumbnail": "https://i.ytimg.com/vi/unrCOPsPP7E/hqdefault.jpg",
+      "duration": "PT3M20S",
+      "publishedAt": "2026-12-26T12:51:57Z",
       "region": "AU"
     },
     {
@@ -884,24 +902,6 @@
       "thumbnail": "https://i.ytimg.com/vi/emrQ86oJK7w/hqdefault.jpg",
       "duration": "PT5M2S",
       "publishedAt": "2026-12-04T13:45:30Z",
-      "region": "AU"
-    },
-    {
-      "id": "-Hi8eywg9cE",
-      "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
-      "channelTitle": "Justice - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/-Hi8eywg9cE/hqdefault.jpg",
-      "duration": "PT3M42S",
-      "publishedAt": "2026-12-12T00:53:19Z",
-      "region": "AU"
-    },
-    {
-      "id": "upilTqWh37o",
-      "title": "Christmas Came Early",
-      "channelTitle": "LISA - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/upilTqWh37o/hqdefault.jpg",
-      "duration": "PT2M56S",
-      "publishedAt": "2026-12-04T00:00:37Z",
       "region": "AU"
     },
     {
@@ -950,6 +950,15 @@
       "region": "DE"
     },
     {
+      "id": "JSIhkSnGFb0",
+      "title": "Pashanim - liegen bleiben freestyle",
+      "channelTitle": "Pashanim Nulldreinull",
+      "thumbnail": "https://i.ytimg.com/vi/JSIhkSnGFb0/hqdefault.jpg",
+      "duration": "PT2M3S",
+      "publishedAt": "2026-12-28T20:00:07Z",
+      "region": "DE"
+    },
+    {
       "id": "bjgcPUIGkes",
       "title": "Al Shami - Eja el Leil [Official Lyric Video] (2026) / الشامي - إجا الليل",
       "channelTitle": "Al Shami - الشامي",
@@ -974,6 +983,15 @@
       "thumbnail": "https://i.ytimg.com/vi/Bq1eMf_ly5E/hqdefault.jpg",
       "duration": "PT2M40S",
       "publishedAt": "2026-12-22T18:44:49Z",
+      "region": "DE"
+    },
+    {
+      "id": "HwxiWkKAZRI",
+      "title": "В устата на хората напук |V ustata na horata napuk| Official ai video music| Prod by GipsyKing YMB|",
+      "channelTitle": "GipsyKing YMB",
+      "thumbnail": "https://i.ytimg.com/vi/HwxiWkKAZRI/hqdefault.jpg",
+      "duration": "PT2M43S",
+      "publishedAt": "2026-12-23T17:00:09Z",
       "region": "DE"
     },
     {
@@ -1013,39 +1031,21 @@
       "region": "DE"
     },
     {
-      "id": "HwxiWkKAZRI",
-      "title": "В устата на хората напук |V ustata na horata napuk| Official ai video music| Prod by GipsyKing YMB|",
-      "channelTitle": "GipsyKing YMB",
-      "thumbnail": "https://i.ytimg.com/vi/HwxiWkKAZRI/hqdefault.jpg",
-      "duration": "PT2M43S",
-      "publishedAt": "2026-12-23T17:00:09Z",
+      "id": "Vf-WdBjPmnw",
+      "title": "Don Omar - Danza Kuduro Remix",
+      "channelTitle": "Mohib Beats",
+      "thumbnail": "https://i.ytimg.com/vi/Vf-WdBjPmnw/hqdefault.jpg",
+      "duration": "PT5M18S",
+      "publishedAt": "2026-12-06T15:00:24Z",
       "region": "DE"
     },
     {
-      "id": "HWVF5TjFNVY",
-      "title": "José Feliciano - Feliz Navidad (Letra/Lyrics)",
-      "channelTitle": "Creative Chaos",
-      "thumbnail": "https://i.ytimg.com/vi/HWVF5TjFNVY/hqdefault.jpg",
-      "duration": "PT3M3S",
-      "publishedAt": "2026-12-12T14:00:13Z",
-      "region": "DE"
-    },
-    {
-      "id": "JSIhkSnGFb0",
-      "title": "Pashanim - liegen bleiben freestyle",
-      "channelTitle": "Pashanim Nulldreinull",
-      "thumbnail": "https://i.ytimg.com/vi/JSIhkSnGFb0/hqdefault.jpg",
-      "duration": "PT2M3S",
-      "publishedAt": "2026-12-28T20:00:07Z",
-      "region": "DE"
-    },
-    {
-      "id": "Cqj7raivnKI",
-      "title": "Meda × Shyhrete Behluli - Nuse ma t’mire per sivjet",
-      "channelTitle": "MEDA",
-      "thumbnail": "https://i.ytimg.com/vi/Cqj7raivnKI/hqdefault.jpg",
-      "duration": "PT3M11S",
-      "publishedAt": "2026-12-17T17:00:08Z",
+      "id": "vrm_739Sl7s",
+      "title": "Akhras x Wadih El Cheikh - ATARI (Official Music Video) أخرس ووديع الشيخ - أتاري",
+      "channelTitle": "akhras - الاخرس",
+      "thumbnail": "https://i.ytimg.com/vi/vrm_739Sl7s/hqdefault.jpg",
+      "duration": "PT3M31S",
+      "publishedAt": "2026-12-24T16:00:07Z",
       "region": "DE"
     },
     {
@@ -1058,21 +1058,21 @@
       "region": "DE"
     },
     {
-      "id": "6hOdnQeIovM",
-      "title": "Céline Dion - Happy Xmas (War Is Over) (Official Lyric Video)",
-      "channelTitle": "CelineDionVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/6hOdnQeIovM/hqdefault.jpg",
-      "duration": "PT4M14S",
-      "publishedAt": "2026-12-14T08:00:32Z",
+      "id": "HWVF5TjFNVY",
+      "title": "José Feliciano - Feliz Navidad (Letra/Lyrics)",
+      "channelTitle": "Creative Chaos",
+      "thumbnail": "https://i.ytimg.com/vi/HWVF5TjFNVY/hqdefault.jpg",
+      "duration": "PT3M3S",
+      "publishedAt": "2026-12-12T14:00:13Z",
       "region": "DE"
     },
     {
-      "id": "HsJEpOH20SU",
-      "title": "O Holy Night 🎄 | Beautiful Irish Celtic Christmas Carol | Gaelic Whispers",
-      "channelTitle": "Gaelic Whispers",
-      "thumbnail": "https://i.ytimg.com/vi/HsJEpOH20SU/hqdefault.jpg",
-      "duration": "PT5M59S",
-      "publishedAt": "2026-12-14T09:17:58Z",
+      "id": "Cqj7raivnKI",
+      "title": "Meda × Shyhrete Behluli - Nuse ma t’mire per sivjet",
+      "channelTitle": "MEDA",
+      "thumbnail": "https://i.ytimg.com/vi/Cqj7raivnKI/hqdefault.jpg",
+      "duration": "PT3M11S",
+      "publishedAt": "2026-12-17T17:00:08Z",
       "region": "DE"
     },
     {
@@ -1103,21 +1103,21 @@
       "region": "FR"
     },
     {
-      "id": "vpx3xSFXfSo",
-      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
-      "channelTitle": "Travis Scott",
-      "thumbnail": "https://i.ytimg.com/vi/vpx3xSFXfSo/hqdefault.jpg",
-      "duration": "PT5M23S",
-      "publishedAt": "2026-12-23T20:00:07Z",
-      "region": "FR"
-    },
-    {
       "id": "2k4hd0mWhlI",
       "title": "LACRIM - JNG (CLIP OFFICIEL)",
       "channelTitle": "Lacrim",
       "thumbnail": "https://i.ytimg.com/vi/2k4hd0mWhlI/hqdefault.jpg",
       "duration": "PT4M24S",
       "publishedAt": "2026-12-24T23:03:58Z",
+      "region": "FR"
+    },
+    {
+      "id": "vpx3xSFXfSo",
+      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+      "channelTitle": "Travis Scott",
+      "thumbnail": "https://i.ytimg.com/vi/vpx3xSFXfSo/hqdefault.jpg",
+      "duration": "PT5M23S",
+      "publishedAt": "2026-12-23T20:00:07Z",
       "region": "FR"
     },
     {
@@ -1184,21 +1184,21 @@
       "region": "FR"
     },
     {
-      "id": "KSCLq2pWem0",
-      "title": "Tiakola & Theodora - La Nocturne (11.12.2026)",
-      "channelTitle": "TIAKOLA",
-      "thumbnail": "https://i.ytimg.com/vi/KSCLq2pWem0/hqdefault.jpg",
-      "duration": "PT3M42S",
-      "publishedAt": "2026-12-12T22:30:36Z",
-      "region": "FR"
-    },
-    {
       "id": "XQ0lLY_K5NY",
       "title": "Jeck - Roses et dentelles (Clip officiel)",
       "channelTitle": "JECK",
       "thumbnail": "https://i.ytimg.com/vi/XQ0lLY_K5NY/hqdefault.jpg",
       "duration": "PT2M40S",
       "publishedAt": "2026-12-21T17:00:10Z",
+      "region": "FR"
+    },
+    {
+      "id": "KSCLq2pWem0",
+      "title": "Tiakola & Theodora - La Nocturne (11.12.2026)",
+      "channelTitle": "TIAKOLA",
+      "thumbnail": "https://i.ytimg.com/vi/KSCLq2pWem0/hqdefault.jpg",
+      "duration": "PT3M42S",
+      "publishedAt": "2026-12-12T22:30:36Z",
       "region": "FR"
     },
     {
@@ -1211,12 +1211,12 @@
       "region": "FR"
     },
     {
-      "id": "lT588-003v4",
-      "title": "Rsko - Chambre d'hôtel feat. Mauvais Djo (Clip officiel)",
-      "channelTitle": "Rsko",
-      "thumbnail": "https://i.ytimg.com/vi/lT588-003v4/hqdefault.jpg",
-      "duration": "PT2M33S",
-      "publishedAt": "2026-12-14T17:00:06Z",
+      "id": "ARDLTNsiwf0",
+      "title": "Victony - SLICK Afro Remix (with Rema)",
+      "channelTitle": "Victony",
+      "thumbnail": "https://i.ytimg.com/vi/ARDLTNsiwf0/hqdefault.jpg",
+      "duration": "PT2M57S",
+      "publishedAt": "2026-12-24T19:00:39Z",
       "region": "FR"
     },
     {
@@ -1229,6 +1229,15 @@
       "region": "FR"
     },
     {
+      "id": "lT588-003v4",
+      "title": "Rsko - Chambre d'hôtel feat. Mauvais Djo (Clip officiel)",
+      "channelTitle": "Rsko",
+      "thumbnail": "https://i.ytimg.com/vi/lT588-003v4/hqdefault.jpg",
+      "duration": "PT2M33S",
+      "publishedAt": "2026-12-14T17:00:06Z",
+      "region": "FR"
+    },
+    {
       "id": "Eh_z1twwQdo",
       "title": "JKSN - Düsseldorf (Clip Officiel)",
       "channelTitle": "Jksn Officiel",
@@ -1238,30 +1247,21 @@
       "region": "FR"
     },
     {
-      "id": "ARDLTNsiwf0",
-      "title": "Victony - SLICK Afro Remix (with Rema)",
-      "channelTitle": "Victony",
-      "thumbnail": "https://i.ytimg.com/vi/ARDLTNsiwf0/hqdefault.jpg",
-      "duration": "PT2M57S",
-      "publishedAt": "2026-12-24T19:00:39Z",
-      "region": "FR"
-    },
-    {
-      "id": "J3Ov-J6P7JY",
-      "title": "LE VRAI OLI",
-      "channelTitle": "Bigflo et Oli",
-      "thumbnail": "https://i.ytimg.com/vi/J3Ov-J6P7JY/hqdefault.jpg",
-      "duration": "PT3M2S",
-      "publishedAt": "2026-12-18T12:59:41Z",
-      "region": "FR"
-    },
-    {
       "id": "FYYakGldyxE",
       "title": "2 Mètres - INTRO COMPORTEMENT (Clip Officiel)",
       "channelTitle": "2 Mètres",
       "thumbnail": "https://i.ytimg.com/vi/FYYakGldyxE/hqdefault.jpg",
       "duration": "PT2M57S",
       "publishedAt": "2026-12-25T17:00:05Z",
+      "region": "FR"
+    },
+    {
+      "id": "_Lz1B4lVPRs",
+      "title": "LES TENEBRES 2",
+      "channelTitle": "Kanay - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/_Lz1B4lVPRs/hqdefault.jpg",
+      "duration": "PT2M40S",
+      "publishedAt": "2026-12-24T10:03:51Z",
       "region": "FR"
     },
     {
@@ -1283,6 +1283,15 @@
       "region": "JP"
     },
     {
+      "id": "BACYGuQjvNQ",
+      "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)' | PRESS START♥︎ ENCORE in JAPAN",
+      "channelTitle": "ILLIT",
+      "thumbnail": "https://i.ytimg.com/vi/BACYGuQjvNQ/hqdefault.jpg",
+      "duration": "PT3M19S",
+      "publishedAt": "2026-12-27T14:30:01Z",
+      "region": "JP"
+    },
+    {
       "id": "tjNEsUV9JRk",
       "title": "Number_i - A.T.W (Visualizer)",
       "channelTitle": "Number_i",
@@ -1301,12 +1310,12 @@
       "region": "JP"
     },
     {
-      "id": "BACYGuQjvNQ",
-      "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)' | PRESS START♥︎ ENCORE in JAPAN",
-      "channelTitle": "ILLIT",
-      "thumbnail": "https://i.ytimg.com/vi/BACYGuQjvNQ/hqdefault.jpg",
-      "duration": "PT3M19S",
-      "publishedAt": "2026-12-27T14:30:01Z",
+      "id": "V1GT8pbx2eE",
+      "title": "MAZZEL / Round 12 -Dance Performance Video-",
+      "channelTitle": "MAZZEL",
+      "thumbnail": "https://i.ytimg.com/vi/V1GT8pbx2eE/hqdefault.jpg",
+      "duration": "PT3M27S",
+      "publishedAt": "2026-12-24T12:00:09Z",
       "region": "JP"
     },
     {
@@ -1316,15 +1325,6 @@
       "thumbnail": "https://i.ytimg.com/vi/bWlIksnQcT8/hqdefault.jpg",
       "duration": "PT4M12S",
       "publishedAt": "2026-12-23T15:00:30Z",
-      "region": "JP"
-    },
-    {
-      "id": "V1GT8pbx2eE",
-      "title": "MAZZEL / Round 12 -Dance Performance Video-",
-      "channelTitle": "MAZZEL",
-      "thumbnail": "https://i.ytimg.com/vi/V1GT8pbx2eE/hqdefault.jpg",
-      "duration": "PT3M27S",
-      "publishedAt": "2026-12-24T12:00:09Z",
       "region": "JP"
     },
     {
@@ -1364,12 +1364,12 @@
       "region": "JP"
     },
     {
-      "id": "WJsW1LmLNNY",
-      "title": "＝LOVE（イコールラブ）/ 恋、はじめました。 -from 9th ANNIVERSARY PREMIUM CONCERT- 【LIVE full】",
-      "channelTitle": "＝LOVE（イコールラブ）公式チャンネル",
-      "thumbnail": "https://i.ytimg.com/vi/WJsW1LmLNNY/hqdefault.jpg",
-      "duration": "PT3M43S",
-      "publishedAt": "2026-12-17T11:00:33Z",
+      "id": "GL_PlWPVMv8",
+      "title": "Mrs. GREEN APPLE – lulu.(第68回 輝く！日本レコード大賞「作曲賞（ポップス部門）」受賞曲)【LIVE from “ゼンジン未到とイ/ミュータブル〜間奏編〜”】",
+      "channelTitle": "Mrs. GREEN APPLE",
+      "thumbnail": "https://i.ytimg.com/vi/GL_PlWPVMv8/hqdefault.jpg",
+      "duration": "PT5M4S",
+      "publishedAt": "2026-12-29T02:59:58Z",
       "region": "JP"
     },
     {
@@ -1382,21 +1382,12 @@
       "region": "JP"
     },
     {
-      "id": "9sw95HtZisw",
-      "title": "Travis Japan - 'きゅんTiger' Christmas ver.",
-      "channelTitle": "Travis Japan",
-      "thumbnail": "https://i.ytimg.com/vi/9sw95HtZisw/hqdefault.jpg",
-      "duration": "PT2M21S",
-      "publishedAt": "2026-12-24T03:00:31Z",
-      "region": "JP"
-    },
-    {
-      "id": "B2QL1GgTM9s",
-      "title": "Suchmos - \"Miree\" with Fujii Kaze The Blow Your Mind TOUR 2026 Zepp Haneda 2026.07.02",
-      "channelTitle": "Suchmos",
-      "thumbnail": "https://i.ytimg.com/vi/B2QL1GgTM9s/hqdefault.jpg",
-      "duration": "PT5M20S",
-      "publishedAt": "2026-12-24T22:01:30Z",
+      "id": "WJsW1LmLNNY",
+      "title": "＝LOVE（イコールラブ）/ 恋、はじめました。 -from 9th ANNIVERSARY PREMIUM CONCERT- 【LIVE full】",
+      "channelTitle": "＝LOVE（イコールラブ）公式チャンネル",
+      "thumbnail": "https://i.ytimg.com/vi/WJsW1LmLNNY/hqdefault.jpg",
+      "duration": "PT3M43S",
+      "publishedAt": "2026-12-17T11:00:33Z",
       "region": "JP"
     },
     {
@@ -1409,21 +1400,12 @@
       "region": "JP"
     },
     {
-      "id": "2Q7A8fFKjzA",
-      "title": "『エトランス・フィーバー』from 超特急 BULLET TRAIN 1st DOME LIVE 「Signal」",
-      "channelTitle": "超特急",
-      "thumbnail": "https://i.ytimg.com/vi/2Q7A8fFKjzA/hqdefault.jpg",
-      "duration": "PT3M44S",
-      "publishedAt": "2026-12-16T11:00:28Z",
-      "region": "JP"
-    },
-    {
-      "id": "1d5Kqmgl6Y8",
-      "title": "≒JOY - ロックスター様 / THE FIRST TAKE",
-      "channelTitle": "THE FIRST TAKE",
-      "thumbnail": "https://i.ytimg.com/vi/1d5Kqmgl6Y8/hqdefault.jpg",
-      "duration": "PT5M19S",
-      "publishedAt": "2026-12-25T13:00:11Z",
+      "id": "9sw95HtZisw",
+      "title": "Travis Japan - 'きゅんTiger' Christmas ver.",
+      "channelTitle": "Travis Japan",
+      "thumbnail": "https://i.ytimg.com/vi/9sw95HtZisw/hqdefault.jpg",
+      "duration": "PT2M21S",
+      "publishedAt": "2026-12-24T03:00:31Z",
       "region": "JP"
     },
     {
@@ -1436,12 +1418,30 @@
       "region": "JP"
     },
     {
-      "id": "43hCI1JVZZw",
-      "title": "シンデレラボーイ - 三枝明那 cover",
-      "channelTitle": "三枝明那 / Saegusa Akina",
-      "thumbnail": "https://i.ytimg.com/vi/43hCI1JVZZw/hqdefault.jpg",
-      "duration": "PT4M5S",
-      "publishedAt": "2026-12-25T15:00:07Z",
+      "id": "B2QL1GgTM9s",
+      "title": "Suchmos - \"Miree\" with Fujii Kaze The Blow Your Mind TOUR 2026 Zepp Haneda 2026.07.02",
+      "channelTitle": "Suchmos",
+      "thumbnail": "https://i.ytimg.com/vi/B2QL1GgTM9s/hqdefault.jpg",
+      "duration": "PT5M20S",
+      "publishedAt": "2026-12-24T22:01:30Z",
+      "region": "JP"
+    },
+    {
+      "id": "1d5Kqmgl6Y8",
+      "title": "≒JOY - ロックスター様 / THE FIRST TAKE",
+      "channelTitle": "THE FIRST TAKE",
+      "thumbnail": "https://i.ytimg.com/vi/1d5Kqmgl6Y8/hqdefault.jpg",
+      "duration": "PT5M19S",
+      "publishedAt": "2026-12-25T13:00:11Z",
+      "region": "JP"
+    },
+    {
+      "id": "2Q7A8fFKjzA",
+      "title": "『エトランス・フィーバー』from 超特急 BULLET TRAIN 1st DOME LIVE 「Signal」",
+      "channelTitle": "超特急",
+      "thumbnail": "https://i.ytimg.com/vi/2Q7A8fFKjzA/hqdefault.jpg",
+      "duration": "PT3M44S",
+      "publishedAt": "2026-12-16T11:00:28Z",
       "region": "JP"
     },
     {
@@ -1463,12 +1463,12 @@
       "region": "KR"
     },
     {
-      "id": "9JDNRo4SbFg",
-      "title": "Farewall For Myself",
-      "channelTitle": "MINAMI - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/9JDNRo4SbFg/hqdefault.jpg",
-      "duration": "PT4M20S",
-      "publishedAt": "2026-12-19T09:02:10Z",
+      "id": "jP-tAOgye2c",
+      "title": "Sound of a Rainy Dawn",
+      "channelTitle": "MINHUI - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/jP-tAOgye2c/hqdefault.jpg",
+      "duration": "PT2M47S",
+      "publishedAt": "2026-12-25T09:02:09Z",
       "region": "KR"
     },
     {
@@ -1481,12 +1481,12 @@
       "region": "KR"
     },
     {
-      "id": "jP-tAOgye2c",
-      "title": "Sound of a Rainy Dawn",
-      "channelTitle": "MINHUI - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/jP-tAOgye2c/hqdefault.jpg",
-      "duration": "PT2M47S",
-      "publishedAt": "2026-12-25T09:02:09Z",
+      "id": "9JDNRo4SbFg",
+      "title": "Farewall For Myself",
+      "channelTitle": "MINAMI - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/9JDNRo4SbFg/hqdefault.jpg",
+      "duration": "PT4M20S",
+      "publishedAt": "2026-12-19T09:02:10Z",
       "region": "KR"
     },
     {
@@ -1517,30 +1517,21 @@
       "region": "KR"
     },
     {
-      "id": "E3TmGUOaRbY",
-      "title": "Being Forgotten",
-      "channelTitle": "Young Zoo - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/E3TmGUOaRbY/hqdefault.jpg",
-      "duration": "PT3M7S",
-      "publishedAt": "2026-12-25T09:03:00Z",
-      "region": "KR"
-    },
-    {
-      "id": "f57u0TtDYgY",
-      "title": "그땐 왜 몰랐던거야 (feat. 이윤희)",
-      "channelTitle": "KYOE - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/f57u0TtDYgY/hqdefault.jpg",
-      "duration": "PT4M21S",
-      "publishedAt": "2026-12-20T03:03:16Z",
-      "region": "KR"
-    },
-    {
       "id": "43dmcilCV_Y",
       "title": "Let's Part When It Snows",
       "channelTitle": "DOKO - Topic",
       "thumbnail": "https://i.ytimg.com/vi/43dmcilCV_Y/hqdefault.jpg",
       "duration": "PT1M58S",
       "publishedAt": "2026-12-23T09:02:48Z",
+      "region": "KR"
+    },
+    {
+      "id": "E3TmGUOaRbY",
+      "title": "Being Forgotten",
+      "channelTitle": "Young Zoo - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/E3TmGUOaRbY/hqdefault.jpg",
+      "duration": "PT3M7S",
+      "publishedAt": "2026-12-25T09:03:00Z",
       "region": "KR"
     },
     {
@@ -1553,30 +1544,12 @@
       "region": "KR"
     },
     {
-      "id": "asfq1THOlas",
-      "title": "Lost",
-      "channelTitle": "Naul - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/asfq1THOlas/hqdefault.jpg",
-      "duration": "PT5M40S",
-      "publishedAt": "2026-12-21T09:03:41Z",
-      "region": "KR"
-    },
-    {
-      "id": "GloRdus61bw",
-      "title": "A Beautiful Farewell",
-      "channelTitle": "slowly - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/GloRdus61bw/hqdefault.jpg",
-      "duration": "PT4M6S",
-      "publishedAt": "2026-12-15T09:03:04Z",
-      "region": "KR"
-    },
-    {
-      "id": "bHDAdWZ7UYY",
-      "title": "Going Home",
-      "channelTitle": "엠씨더맥스(M.C THE MAX) - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/bHDAdWZ7UYY/hqdefault.jpg",
-      "duration": "PT4M22S",
-      "publishedAt": "2026-12-21T09:02:18Z",
+      "id": "QVGUKYKZcE4",
+      "title": "Because I Will",
+      "channelTitle": "PATEKO - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/QVGUKYKZcE4/hqdefault.jpg",
+      "duration": "PT3M26S",
+      "publishedAt": "2026-12-28T09:00:16Z",
       "region": "KR"
     },
     {
@@ -1589,21 +1562,21 @@
       "region": "KR"
     },
     {
-      "id": "FTFBi3-ZTpE",
-      "title": "미제 (untitled)",
-      "channelTitle": "Stray Kids - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/FTFBi3-ZTpE/hqdefault.jpg",
-      "duration": "PT3M3S",
-      "publishedAt": "2026-12-17T05:04:45Z",
+      "id": "f57u0TtDYgY",
+      "title": "그땐 왜 몰랐던거야 (feat. 이윤희)",
+      "channelTitle": "KYOE - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/f57u0TtDYgY/hqdefault.jpg",
+      "duration": "PT4M21S",
+      "publishedAt": "2026-12-20T03:03:16Z",
       "region": "KR"
     },
     {
-      "id": "c0nu2cBYR8o",
-      "title": "Number Five",
-      "channelTitle": "YANGHONGWON - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/c0nu2cBYR8o/hqdefault.jpg",
-      "duration": "PT3M41S",
-      "publishedAt": "2026-12-25T03:01:26Z",
+      "id": "VWxh-gedlG0",
+      "title": "Firework",
+      "channelTitle": "N.Flying - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/VWxh-gedlG0/hqdefault.jpg",
+      "duration": "PT3M53S",
+      "publishedAt": "2026-12-27T09:01:24Z",
       "region": "KR"
     },
     {
@@ -1616,12 +1589,39 @@
       "region": "KR"
     },
     {
-      "id": "7r7d86gKq2M",
-      "title": "넌 할 수 있어",
-      "channelTitle": "Roy Kim - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/7r7d86gKq2M/hqdefault.jpg",
-      "duration": "PT5M3S",
-      "publishedAt": "2026-12-19T09:01:39Z",
+      "id": "CWfwe_RGO74",
+      "title": "11:59",
+      "channelTitle": "PATEKO - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/CWfwe_RGO74/hqdefault.jpg",
+      "duration": "PT3M24S",
+      "publishedAt": "2026-12-28T09:00:11Z",
+      "region": "KR"
+    },
+    {
+      "id": "asfq1THOlas",
+      "title": "Lost",
+      "channelTitle": "Naul - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/asfq1THOlas/hqdefault.jpg",
+      "duration": "PT5M40S",
+      "publishedAt": "2026-12-21T09:03:41Z",
+      "region": "KR"
+    },
+    {
+      "id": "BACYGuQjvNQ",
+      "title": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)' | PRESS START♥︎ ENCORE in JAPAN",
+      "channelTitle": "ILLIT",
+      "thumbnail": "https://i.ytimg.com/vi/BACYGuQjvNQ/hqdefault.jpg",
+      "duration": "PT3M19S",
+      "publishedAt": "2026-12-27T14:30:01Z",
+      "region": "KR"
+    },
+    {
+      "id": "GloRdus61bw",
+      "title": "A Beautiful Farewell",
+      "channelTitle": "slowly - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/GloRdus61bw/hqdefault.jpg",
+      "duration": "PT4M6S",
+      "publishedAt": "2026-12-15T09:03:04Z",
       "region": "KR"
     },
     {
@@ -1634,21 +1634,21 @@
       "region": "BR"
     },
     {
-      "id": "J1IzMlgkjSw",
-      "title": "A MAIOR RESENHA DAS AMÉRICAS AO VIVO | VERÃO AGROPLAY & RESENHA DOS AMIGOS!",
-      "channelTitle": "GR6 EXPLODE",
-      "thumbnail": "https://i.ytimg.com/vi/J1IzMlgkjSw/hqdefault.jpg",
-      "duration": "PT10M13S",
-      "publishedAt": "2026-12-15T15:00:08Z",
-      "region": "BR"
-    },
-    {
       "id": "X4JwtHsBQcA",
       "title": "MC Dricka - Meu Amor (feat. DG e Batidão Stronda e Dlima7) | GR6 Explode",
       "channelTitle": "GR6 EXPLODE",
       "thumbnail": "https://i.ytimg.com/vi/X4JwtHsBQcA/hqdefault.jpg",
       "duration": "PT2M32S",
       "publishedAt": "2026-12-23T15:00:08Z",
+      "region": "BR"
+    },
+    {
+      "id": "J1IzMlgkjSw",
+      "title": "A MAIOR RESENHA DAS AMÉRICAS AO VIVO | VERÃO AGROPLAY & RESENHA DOS AMIGOS!",
+      "channelTitle": "GR6 EXPLODE",
+      "thumbnail": "https://i.ytimg.com/vi/J1IzMlgkjSw/hqdefault.jpg",
+      "duration": "PT10M13S",
+      "publishedAt": "2026-12-15T15:00:08Z",
       "region": "BR"
     },
     {
@@ -1688,15 +1688,6 @@
       "region": "BR"
     },
     {
-      "id": "JBl3zhHpnzo",
-      "title": "O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos",
-      "channelTitle": "GR6 EXPLODE",
-      "thumbnail": "https://i.ytimg.com/vi/JBl3zhHpnzo/hqdefault.jpg",
-      "duration": "PT13M12S",
-      "publishedAt": "2026-12-10T15:00:09Z",
-      "region": "BR"
-    },
-    {
       "id": "4OwSGRvgLJg",
       "title": "Tão Distante / Cidade Vizinha - Natanzinho Lima - NA LIGA DO BREGA",
       "channelTitle": "Natanzinho Lima Oficial",
@@ -1706,21 +1697,30 @@
       "region": "BR"
     },
     {
-      "id": "xiDCjDYmlW8",
-      "title": "Simone Mendes - CADA VOLTA É UM RECOMEÇO part. @olucianocamargo (MINHAS MEMÓRIAS)",
-      "channelTitle": "Simone Mendes",
-      "thumbnail": "https://i.ytimg.com/vi/xiDCjDYmlW8/hqdefault.jpg",
-      "duration": "PT4M34S",
-      "publishedAt": "2026-12-17T15:02:00Z",
-      "region": "BR"
-    },
-    {
       "id": "6_UWli7n344",
       "title": "Destino (Ao Vivo)",
       "channelTitle": "Natanzinho Lima - Topic",
       "thumbnail": "https://i.ytimg.com/vi/6_UWli7n344/hqdefault.jpg",
       "duration": "PT1M25S",
       "publishedAt": "2026-12-23T21:15:17Z",
+      "region": "BR"
+    },
+    {
+      "id": "JBl3zhHpnzo",
+      "title": "O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos",
+      "channelTitle": "GR6 EXPLODE",
+      "thumbnail": "https://i.ytimg.com/vi/JBl3zhHpnzo/hqdefault.jpg",
+      "duration": "PT13M12S",
+      "publishedAt": "2026-12-10T15:00:09Z",
+      "region": "BR"
+    },
+    {
+      "id": "xiDCjDYmlW8",
+      "title": "Simone Mendes - CADA VOLTA É UM RECOMEÇO part. @olucianocamargo (MINHAS MEMÓRIAS)",
+      "channelTitle": "Simone Mendes",
+      "thumbnail": "https://i.ytimg.com/vi/xiDCjDYmlW8/hqdefault.jpg",
+      "duration": "PT4M34S",
+      "publishedAt": "2026-12-17T15:02:00Z",
       "region": "BR"
     },
     {
@@ -1742,21 +1742,21 @@
       "region": "BR"
     },
     {
-      "id": "nQ23rvexg_U",
-      "title": "Zé Neto e Cristiano - EU LIGO PRA VOCÊ (15 Anos - Ao Vivo em Brasília)",
-      "channelTitle": "Zé Neto e Cristiano",
-      "thumbnail": "https://i.ytimg.com/vi/nQ23rvexg_U/hqdefault.jpg",
-      "duration": "PT2M58S",
-      "publishedAt": "2026-12-18T00:16:29Z",
-      "region": "BR"
-    },
-    {
       "id": "UQ91I_fr480",
       "title": "Zé Neto e Cristiano - CADEIRA CATIVA (15 Anos - Ao Vivo em Brasília)",
       "channelTitle": "Zé Neto e Cristiano",
       "thumbnail": "https://i.ytimg.com/vi/UQ91I_fr480/hqdefault.jpg",
       "duration": "PT2M44S",
       "publishedAt": "2026-12-21T15:13:50Z",
+      "region": "BR"
+    },
+    {
+      "id": "nQ23rvexg_U",
+      "title": "Zé Neto e Cristiano - EU LIGO PRA VOCÊ (15 Anos - Ao Vivo em Brasília)",
+      "channelTitle": "Zé Neto e Cristiano",
+      "thumbnail": "https://i.ytimg.com/vi/nQ23rvexg_U/hqdefault.jpg",
+      "duration": "PT2M58S",
+      "publishedAt": "2026-12-18T00:16:29Z",
       "region": "BR"
     },
     {
@@ -1967,21 +1967,21 @@
       "region": "MX"
     },
     {
-      "id": "yictJ7koMwM",
-      "title": "PREGÚNTALE",
-      "channelTitle": "Edgar Barrera - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/yictJ7koMwM/hqdefault.jpg",
-      "duration": "PT3M34S",
-      "publishedAt": "2026-12-15T00:05:05Z",
+      "id": "uldnzoe_S6o",
+      "title": "Efecto Activado - POPURRÍ DEL HIJO AUSENTE (En Vivo) ft. Banda Alegres Por Tradición",
+      "channelTitle": "Efecto Activado",
+      "thumbnail": "https://i.ytimg.com/vi/uldnzoe_S6o/hqdefault.jpg",
+      "duration": "PT8M28S",
+      "publishedAt": "2026-12-19T01:05:08Z",
       "region": "MX"
     },
     {
-      "id": "yJwkbD6beKc",
-      "title": "Ya Fue",
-      "channelTitle": "Fuerza Regida - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/yJwkbD6beKc/hqdefault.jpg",
-      "duration": "PT3M41S",
-      "publishedAt": "2026-12-15T18:32:09Z",
+      "id": "VO_tw8ClSCk",
+      "title": "Supiste Hacerme Mal En Vivo - Edwin Luna y La Trakalosa de Mty x Hernán Sepúlveda (Video Oficial)",
+      "channelTitle": "RemexMusic",
+      "thumbnail": "https://i.ytimg.com/vi/VO_tw8ClSCk/hqdefault.jpg",
+      "duration": "PT4M",
+      "publishedAt": "2026-12-18T22:00:07Z",
       "region": "MX"
     },
     {
@@ -2013,7 +2013,7 @@
     },
     {
       "id": "L2rnJ5ZlFf0",
-      "title": "SALAH APA - SHINTA GISUL FT MALA AGATHA | SALAH APA YANG TAK KU MAAFKAN (LIVE VIDEO) DANGDUT EMPERAN",
+      "title": "SALAH APA - MALA AGATHA FT SHINTA GISUL | SALAH APA YANG TAK KU MAAFKAN (LIVE VIDEO) DANGDUT EMPERAN",
       "channelTitle": "Mala Agatha Official",
       "thumbnail": "https://i.ytimg.com/vi/L2rnJ5ZlFf0/hqdefault.jpg",
       "duration": "PT8M30S",
@@ -2048,21 +2048,21 @@
       "region": "ID"
     },
     {
-      "id": "Ke52dlHPEZc",
-      "title": "Dunia Yang Nanti",
-      "channelTitle": "Raim laode - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/Ke52dlHPEZc/hqdefault.jpg",
-      "duration": "PT3M23S",
-      "publishedAt": "2026-12-17T03:29:45Z",
-      "region": "ID"
-    },
-    {
       "id": "3SjUdnNDMCY",
       "title": "Jeyma Monica ft. Dini Kurnia - NDORO AYU (Official Live Music Video) Ndah Bungahe Saget Sesandingan",
       "channelTitle": "Jeyma Monica Official",
       "thumbnail": "https://i.ytimg.com/vi/3SjUdnNDMCY/hqdefault.jpg",
       "duration": "PT4M59S",
       "publishedAt": "2026-12-24T03:00:08Z",
+      "region": "ID"
+    },
+    {
+      "id": "Ke52dlHPEZc",
+      "title": "Dunia Yang Nanti",
+      "channelTitle": "Raim laode - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/Ke52dlHPEZc/hqdefault.jpg",
+      "duration": "PT3M23S",
+      "publishedAt": "2026-12-17T03:29:45Z",
       "region": "ID"
     },
     {
@@ -2075,39 +2075,21 @@
       "region": "ID"
     },
     {
+      "id": "xUszlZ4y-r0",
+      "title": "Bruno Mars - Just The Way You Are (Lyrics)",
+      "channelTitle": "Airwave Trends",
+      "thumbnail": "https://i.ytimg.com/vi/xUszlZ4y-r0/hqdefault.jpg",
+      "duration": "PT3M40S",
+      "publishedAt": "2026-12-27T16:00:27Z",
+      "region": "ID"
+    },
+    {
       "id": "Hi0VWDN4H_E",
       "title": "MIMPI MANIS - Fandho Rmxr ( Dangdut Remix ) 2026",
       "channelTitle": "Fandho Rmxr",
       "thumbnail": "https://i.ytimg.com/vi/Hi0VWDN4H_E/hqdefault.jpg",
       "duration": "PT5M1S",
       "publishedAt": "2026-12-20T12:08:58Z",
-      "region": "ID"
-    },
-    {
-      "id": "y_2m46DdKMs",
-      "title": "Backstreet Boys - Shape Of My Heart (Lyrics)",
-      "channelTitle": "3starz",
-      "thumbnail": "https://i.ytimg.com/vi/y_2m46DdKMs/hqdefault.jpg",
-      "duration": "PT3M50S",
-      "publishedAt": "2026-12-21T08:59:05Z",
-      "region": "ID"
-    },
-    {
-      "id": "yVfnpQB5DR8",
-      "title": "Maulana Ardiansyah Feat Laila Ayu - CINTA DARI SEBERANG (Live Dangdut Lembayung Music)",
-      "channelTitle": "TA PRO Music & Publishing",
-      "thumbnail": "https://i.ytimg.com/vi/yVfnpQB5DR8/hqdefault.jpg",
-      "duration": "PT6M40S",
-      "publishedAt": "2026-12-07T12:00:10Z",
-      "region": "ID"
-    },
-    {
-      "id": "rwZrR0MaVcc",
-      "title": "Puteri__Kurindukan Dirimu (Extended Version)",
-      "channelTitle": "Release - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/rwZrR0MaVcc/hqdefault.jpg",
-      "duration": "PT5M30S",
-      "publishedAt": "2026-12-19T15:14:42Z",
       "region": "ID"
     },
     {
@@ -2120,12 +2102,21 @@
       "region": "ID"
     },
     {
-      "id": "4bjsLfQTAFc",
-      "title": "DIKE SABRINA - PUNDHUTNA REMBULAN ( Royal Music Live - Jamming Session )",
-      "channelTitle": "RC Music",
-      "thumbnail": "https://i.ytimg.com/vi/4bjsLfQTAFc/hqdefault.jpg",
-      "duration": "PT4M53S",
-      "publishedAt": "2026-12-23T12:00:06Z",
+      "id": "y_2m46DdKMs",
+      "title": "Backstreet Boys - Shape Of My Heart (Lyrics)",
+      "channelTitle": "3starz",
+      "thumbnail": "https://i.ytimg.com/vi/y_2m46DdKMs/hqdefault.jpg",
+      "duration": "PT3M50S",
+      "publishedAt": "2026-12-21T08:59:05Z",
+      "region": "ID"
+    },
+    {
+      "id": "rwZrR0MaVcc",
+      "title": "Puteri__Kurindukan Dirimu (Extended Version)",
+      "channelTitle": "Mizuno - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/rwZrR0MaVcc/hqdefault.jpg",
+      "duration": "PT5M30S",
+      "publishedAt": "2026-12-19T15:14:42Z",
       "region": "ID"
     },
     {
@@ -2138,6 +2129,24 @@
       "region": "ID"
     },
     {
+      "id": "4bjsLfQTAFc",
+      "title": "DIKE SABRINA - PUNDHUTNA REMBULAN ( Royal Music Live - Jamming Session )",
+      "channelTitle": "RC Music",
+      "thumbnail": "https://i.ytimg.com/vi/4bjsLfQTAFc/hqdefault.jpg",
+      "duration": "PT4M53S",
+      "publishedAt": "2026-12-23T12:00:06Z",
+      "region": "ID"
+    },
+    {
+      "id": "yVfnpQB5DR8",
+      "title": "Maulana Ardiansyah Feat Laila Ayu - CINTA DARI SEBERANG (Live Dangdut Lembayung Music)",
+      "channelTitle": "TA PRO Music & Publishing",
+      "thumbnail": "https://i.ytimg.com/vi/yVfnpQB5DR8/hqdefault.jpg",
+      "duration": "PT6M40S",
+      "publishedAt": "2026-12-07T12:00:10Z",
+      "region": "ID"
+    },
+    {
       "id": "7LgMdMLsnMc",
       "title": "HAPPY ASMARA - AMNESIA ( Official Live Video Royal Music )",
       "channelTitle": "RC Music",
@@ -2147,21 +2156,12 @@
       "region": "ID"
     },
     {
-      "id": "ssHWAKCuo-8",
-      "title": "SALAH APA - Dini Kurnia Feat. Jeyma Monica (Official Music Video) ",
-      "channelTitle": "Dini Kurnia Official",
-      "thumbnail": "https://i.ytimg.com/vi/ssHWAKCuo-8/hqdefault.jpg",
-      "duration": "PT7M23S",
-      "publishedAt": "2026-12-06T08:15:08Z",
-      "region": "ID"
-    },
-    {
-      "id": "amGTLNYbkX0",
-      "title": "Iqro'",
-      "channelTitle": "Raim laode - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/amGTLNYbkX0/hqdefault.jpg",
-      "duration": "PT3M55S",
-      "publishedAt": "2026-12-17T03:29:45Z",
+      "id": "iXBlEO8fcdk",
+      "title": "KAPILUT - Rini Epeledut ",
+      "channelTitle": "RINI EPELEDUT OFFICIAL",
+      "thumbnail": "https://i.ytimg.com/vi/iXBlEO8fcdk/hqdefault.jpg",
+      "duration": "PT5M30S",
+      "publishedAt": "2026-12-18T11:00:21Z",
       "region": "ID"
     },
     {
@@ -2183,21 +2183,21 @@
       "region": "PH"
     },
     {
-      "id": "k2uCPoC2yzQ",
-      "title": "Sana'Y Di Nalang – Bandang Lapis | R&B Cover by Chico Studio",
-      "channelTitle": "Chico Studio",
-      "thumbnail": "https://i.ytimg.com/vi/k2uCPoC2yzQ/hqdefault.jpg",
-      "duration": "PT5M13S",
-      "publishedAt": "2026-12-19T09:00:05Z",
-      "region": "PH"
-    },
-    {
       "id": "Eix41ZXgx1k",
       "title": "RAPROJECT SIX - ALABANG (Official Music Video)",
       "channelTitle": "RAPROJECT SIX",
       "thumbnail": "https://i.ytimg.com/vi/Eix41ZXgx1k/hqdefault.jpg",
       "duration": "PT5M40S",
       "publishedAt": "2026-12-26T12:36:01Z",
+      "region": "PH"
+    },
+    {
+      "id": "k2uCPoC2yzQ",
+      "title": "Sana'Y Di Nalang – Bandang Lapis | R&B Cover by Chico Studio",
+      "channelTitle": "Chico Studio",
+      "thumbnail": "https://i.ytimg.com/vi/k2uCPoC2yzQ/hqdefault.jpg",
+      "duration": "PT5M13S",
+      "publishedAt": "2026-12-19T09:00:05Z",
       "region": "PH"
     },
     {
@@ -2228,6 +2228,15 @@
       "region": "PH"
     },
     {
+      "id": "7SU4XgMoDDw",
+      "title": "Unwell - Matchbox Twenty | Serenade Studio (Romantic Rock Cover)",
+      "channelTitle": "Serenade Studio",
+      "thumbnail": "https://i.ytimg.com/vi/7SU4XgMoDDw/hqdefault.jpg",
+      "duration": "PT3M34S",
+      "publishedAt": "2026-12-22T11:47:49Z",
+      "region": "PH"
+    },
+    {
       "id": "ftOMd6vBxP4",
       "title": "Uncle Dags -  Ako lang to (Official Music Video)",
       "channelTitle": "Uncle Dags",
@@ -2246,21 +2255,21 @@
       "region": "PH"
     },
     {
+      "id": "xUszlZ4y-r0",
+      "title": "Bruno Mars - Just The Way You Are (Lyrics)",
+      "channelTitle": "Airwave Trends",
+      "thumbnail": "https://i.ytimg.com/vi/xUszlZ4y-r0/hqdefault.jpg",
+      "duration": "PT3M40S",
+      "publishedAt": "2026-12-27T16:00:27Z",
+      "region": "PH"
+    },
+    {
       "id": "8kQDUetYMVg",
       "title": "FLOW G - Cool Lang ft. Nik Makino (Official Music Video)",
       "channelTitle": "FLOW G",
       "thumbnail": "https://i.ytimg.com/vi/8kQDUetYMVg/hqdefault.jpg",
       "duration": "PT2M57S",
       "publishedAt": "2026-12-08T08:01:24Z",
-      "region": "PH"
-    },
-    {
-      "id": "AKfu-6UeGEk",
-      "title": "Little Paradise 🌾❤️ | Romantic Country Reggae & Honky Tonk Dance | Sams_Country",
-      "channelTitle": "Sams_Country",
-      "thumbnail": "https://i.ytimg.com/vi/AKfu-6UeGEk/hqdefault.jpg",
-      "duration": "PT5M22S",
-      "publishedAt": "2026-12-14T10:19:11Z",
       "region": "PH"
     },
     {
@@ -2273,21 +2282,12 @@
       "region": "PH"
     },
     {
-      "id": "7SU4XgMoDDw",
-      "title": "Unwell - Matchbox Twenty | Serenade Studio (Romantic Rock Cover)",
-      "channelTitle": "Serenade Studio",
-      "thumbnail": "https://i.ytimg.com/vi/7SU4XgMoDDw/hqdefault.jpg",
-      "duration": "PT3M34S",
-      "publishedAt": "2026-12-22T11:47:49Z",
-      "region": "PH"
-    },
-    {
-      "id": "4CDLIMTxdiU",
-      "title": "Ariana Grande - Santa Tell Me (Lyrics)",
-      "channelTitle": "Cakes & Eclairs",
-      "thumbnail": "https://i.ytimg.com/vi/4CDLIMTxdiU/hqdefault.jpg",
-      "duration": "PT3M14S",
-      "publishedAt": "2026-12-23T16:37:04Z",
+      "id": "AKfu-6UeGEk",
+      "title": "Little Paradise 🌾❤️ | Romantic Country Reggae & Honky Tonk Dance | Sams_Country",
+      "channelTitle": "Sams_Country",
+      "thumbnail": "https://i.ytimg.com/vi/AKfu-6UeGEk/hqdefault.jpg",
+      "duration": "PT5M22S",
+      "publishedAt": "2026-12-14T10:19:11Z",
       "region": "PH"
     },
     {
@@ -2318,6 +2318,15 @@
       "region": "PH"
     },
     {
+      "id": "rsNAEAeslJc",
+      "title": "Rafael Valerio - RV ][ My Heart Still Won’t Let You Go ][ Official Lyric",
+      "channelTitle": "Rafael Valerio",
+      "thumbnail": "https://i.ytimg.com/vi/rsNAEAeslJc/hqdefault.jpg",
+      "duration": "PT6M4S",
+      "publishedAt": "2026-12-22T16:10:50Z",
+      "region": "PH"
+    },
+    {
       "id": "14QdQHHc7B0",
       "title": "O Holy Night – A Powerful & Heavenly Christmas Worship Song",
       "channelTitle": "Cozy Magic",
@@ -2327,21 +2336,12 @@
       "region": "PH"
     },
     {
-      "id": "xUszlZ4y-r0",
-      "title": "Bruno Mars - Just The Way You Are (Lyrics)",
-      "channelTitle": "Airwave Trends",
-      "thumbnail": "https://i.ytimg.com/vi/xUszlZ4y-r0/hqdefault.jpg",
-      "duration": "PT3M40S",
-      "publishedAt": "2026-12-27T16:00:27Z",
-      "region": "PH"
-    },
-    {
-      "id": "rsNAEAeslJc",
-      "title": "Rafael Valerio - RV ][ My Heart Still Won’t Let You Go ][ Official Lyric",
-      "channelTitle": "Rafael Valerio",
-      "thumbnail": "https://i.ytimg.com/vi/rsNAEAeslJc/hqdefault.jpg",
-      "duration": "PT6M4S",
-      "publishedAt": "2026-12-22T16:10:50Z",
+      "id": "JzqiaVIS7ZI",
+      "title": "Mhine - Repablikan | Serenade Studio(Romantic Rock Cover)",
+      "channelTitle": "Serenade Studio",
+      "thumbnail": "https://i.ytimg.com/vi/JzqiaVIS7ZI/hqdefault.jpg",
+      "duration": "PT3M33S",
+      "publishedAt": "2026-12-12T09:23:10Z",
       "region": "PH"
     },
     {
@@ -2354,21 +2354,21 @@
       "region": "TH"
     },
     {
-      "id": "6Pz8M0IUKv0",
-      "title": "ฮักเด้อ - ไหมไทย หัวใจศิลป์【OFFICIAL MV】#ฮักเด้อ #ไหมไทยหัวใจศิลป์",
-      "channelTitle": " ไหมไทย หัวใจศิลป์",
-      "thumbnail": "https://i.ytimg.com/vi/6Pz8M0IUKv0/hqdefault.jpg",
-      "duration": "PT4M42S",
-      "publishedAt": "2026-12-18T05:00:08Z",
-      "region": "TH"
-    },
-    {
       "id": "QikhKGpxE_A",
       "title": "ฝากให้เขารัก - Yes'sir Days x FAII AM FINE",
       "channelTitle": "Yes'sir Days",
       "thumbnail": "https://i.ytimg.com/vi/QikhKGpxE_A/hqdefault.jpg",
       "duration": "PT4M18S",
       "publishedAt": "2026-12-23T12:00:26Z",
+      "region": "TH"
+    },
+    {
+      "id": "6Pz8M0IUKv0",
+      "title": "ฮักเด้อ - ไหมไทย หัวใจศิลป์【OFFICIAL MV】#ฮักเด้อ #ไหมไทยหัวใจศิลป์",
+      "channelTitle": " ไหมไทย หัวใจศิลป์",
+      "thumbnail": "https://i.ytimg.com/vi/6Pz8M0IUKv0/hqdefault.jpg",
+      "duration": "PT4M42S",
+      "publishedAt": "2026-12-18T05:00:08Z",
       "region": "TH"
     },
     {
@@ -2408,12 +2408,12 @@
       "region": "TH"
     },
     {
-      "id": "EIuWl0M-s3I",
-      "title": "BADMIXY - Waiting For (Official MV)",
-      "channelTitle": "Badmixy",
-      "thumbnail": "https://i.ytimg.com/vi/EIuWl0M-s3I/hqdefault.jpg",
-      "duration": "PT4M39S",
-      "publishedAt": "2026-12-11T11:00:07Z",
+      "id": "723FNCivtB0",
+      "title": "โคตรหนาว - ดิด คิตตี้ x เบื้ล ปทุมราช | New Version",
+      "channelTitle": "ดิด คิตตี้ official",
+      "thumbnail": "https://i.ytimg.com/vi/723FNCivtB0/hqdefault.jpg",
+      "duration": "PT4M52S",
+      "publishedAt": "2026-12-24T05:12:19Z",
       "region": "TH"
     },
     {
@@ -2426,21 +2426,21 @@
       "region": "TH"
     },
     {
-      "id": "723FNCivtB0",
-      "title": "โคตรหนาว - ดิด คิตตี้ x เบื้ล ปทุมราช | New Version",
-      "channelTitle": "ดิด คิตตี้ official",
-      "thumbnail": "https://i.ytimg.com/vi/723FNCivtB0/hqdefault.jpg",
-      "duration": "PT4M52S",
-      "publishedAt": "2026-12-24T05:12:19Z",
-      "region": "TH"
-    },
-    {
       "id": "4geg2ya0SMA",
       "title": "ที่ที่ปลอดภัย - Yes'sir Days x FAII AM FINE",
       "channelTitle": "Yes'sir Days",
       "thumbnail": "https://i.ytimg.com/vi/4geg2ya0SMA/hqdefault.jpg",
       "duration": "PT4M58S",
       "publishedAt": "2026-12-22T12:00:35Z",
+      "region": "TH"
+    },
+    {
+      "id": "EIuWl0M-s3I",
+      "title": "BADMIXY - Waiting For (Official MV)",
+      "channelTitle": "Badmixy",
+      "thumbnail": "https://i.ytimg.com/vi/EIuWl0M-s3I/hqdefault.jpg",
+      "duration": "PT4M39S",
+      "publishedAt": "2026-12-11T11:00:07Z",
       "region": "TH"
     },
     {
@@ -2480,12 +2480,21 @@
       "region": "TH"
     },
     {
-      "id": "_QGvsHQB5BI",
-      "title": "BLVCKHEART - ไม่โทรไปแล้ว (LAST CALL) (Official Visualizer)",
-      "channelTitle": "BLVCKHEART",
-      "thumbnail": "https://i.ytimg.com/vi/_QGvsHQB5BI/hqdefault.jpg",
-      "duration": "PT3M13S",
-      "publishedAt": "2026-12-18T10:59:25Z",
+      "id": "iIiPPLHb0gk",
+      "title": "เจ็บนี้อีกนาน Jintara  (Remix) - จินตหรา พูนลาภ Jintara Poonlarp【OFFICIAL Lyric Video】",
+      "channelTitle": "JINTARA CHANNEL OFFICIAL",
+      "thumbnail": "https://i.ytimg.com/vi/iIiPPLHb0gk/hqdefault.jpg",
+      "duration": "PT2M33S",
+      "publishedAt": "2026-12-26T07:46:17Z",
+      "region": "TH"
+    },
+    {
+      "id": "XSfVROgWVps",
+      "title": "PORZAX - ช่างเธอ (Official MV)",
+      "channelTitle": "PORZAX",
+      "thumbnail": "https://i.ytimg.com/vi/XSfVROgWVps/hqdefault.jpg",
+      "duration": "PT4M21S",
+      "publishedAt": "2026-12-27T10:00:06Z",
       "region": "TH"
     },
     {
@@ -2498,12 +2507,12 @@
       "region": "TH"
     },
     {
-      "id": "iIiPPLHb0gk",
-      "title": "เจ็บนี้อีกนาน (Remix) - จินตหรา พูนลาภ Jintara Poonlarp【OFFICIAL Lyric Video】",
-      "channelTitle": "JINTARA CHANNEL OFFICIAL",
-      "thumbnail": "https://i.ytimg.com/vi/iIiPPLHb0gk/hqdefault.jpg",
-      "duration": "PT2M33S",
-      "publishedAt": "2026-12-26T07:46:17Z",
+      "id": "_QGvsHQB5BI",
+      "title": "BLVCKHEART - ไม่โทรไปแล้ว (LAST CALL) (Official Visualizer)",
+      "channelTitle": "BLVCKHEART",
+      "thumbnail": "https://i.ytimg.com/vi/_QGvsHQB5BI/hqdefault.jpg",
+      "duration": "PT3M13S",
+      "publishedAt": "2026-12-18T10:59:25Z",
       "region": "TH"
     },
     {
@@ -2516,15 +2525,6 @@
       "region": "TH"
     },
     {
-      "id": "uI7YccpbwVY",
-      "title": "PURPEECH feat. SERIOUS BACON - อาจเป็นเพราะฉันเอง [Live Session]",
-      "channelTitle": "PURPEECH Official",
-      "thumbnail": "https://i.ytimg.com/vi/uI7YccpbwVY/hqdefault.jpg",
-      "duration": "PT5M43S",
-      "publishedAt": "2026-12-14T12:00:20Z",
-      "region": "TH"
-    },
-    {
       "id": "0yrBnQjpEcc",
       "title": "Tìm Em - Quốc Thiên ft. HNGLE | Live Concert SKYNOTE 2026",
       "channelTitle": "Quốc Thiên Official",
@@ -2534,21 +2534,21 @@
       "region": "VN"
     },
     {
-      "id": "EH5SSkLAkCc",
-      "title": "CẢ HỘI CHỢ XÚC ĐỘNG KHI NGHE BÀ LÃO ĂN XIN HÁT CA KHÚC NÀY - NỖI ĐAU NGƯỜI SA CƠ - MỸ NHUNG AI",
-      "channelTitle": "MỸ NHUNG",
-      "thumbnail": "https://i.ytimg.com/vi/EH5SSkLAkCc/hqdefault.jpg",
-      "duration": "PT5M28S",
-      "publishedAt": "2026-12-12T11:15:07Z",
-      "region": "VN"
-    },
-    {
       "id": "7ysU2cMcmQs",
       "title": "HAI GIỌNG CA NHẠC VÀNG HAY NHẤT-TÀN ĐÊM THƯƠNG NHỚ-ÁNH NHƯ-DIỄM TRANG AI",
       "channelTitle": "Ca- Nhạc sĩ Ánh Như",
       "thumbnail": "https://i.ytimg.com/vi/7ysU2cMcmQs/hqdefault.jpg",
       "duration": "PT5M20S",
       "publishedAt": "2026-12-09T11:30:20Z",
+      "region": "VN"
+    },
+    {
+      "id": "EH5SSkLAkCc",
+      "title": "CẢ HỘI CHỢ XÚC ĐỘNG KHI NGHE BÀ LÃO ĂN XIN HÁT CA KHÚC NÀY - NỖI ĐAU NGƯỜI SA CƠ - MỸ NHUNG AI",
+      "channelTitle": "MỸ NHUNG",
+      "thumbnail": "https://i.ytimg.com/vi/EH5SSkLAkCc/hqdefault.jpg",
+      "duration": "PT5M28S",
+      "publishedAt": "2026-12-12T11:15:07Z",
       "region": "VN"
     },
     {
@@ -2579,15 +2579,6 @@
       "region": "VN"
     },
     {
-      "id": "KIvToUOc2Tc",
-      "title": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
-      "channelTitle": "Sơn Tùng M-TP Official",
-      "thumbnail": "https://i.ytimg.com/vi/KIvToUOc2Tc/hqdefault.jpg",
-      "duration": "PT2M53S",
-      "publishedAt": "2026-12-03T13:00:06Z",
-      "region": "VN"
-    },
-    {
       "id": "Dyx5-VHp-2g",
       "title": "KÉO CO (NEW VER) 🌟 BÉ MỸ NGỌC 🌟 Ca Nhạc Thiếu Nhi Mầm Chồi Lá Vui Nhộn Sôi Động",
       "channelTitle": "Baby Channel",
@@ -2597,21 +2588,30 @@
       "region": "VN"
     },
     {
-      "id": "lcvw75UjzDg",
-      "title": "TRÁI TIM NÀY CŨNG ĐÃ LÀNH VẾT THƯƠNG - MAD LONG | Ca Sĩ Mặt Nạ - The Masked Singer Vietnam 2026",
-      "channelTitle": "Vie Channel - MUSIC",
-      "thumbnail": "https://i.ytimg.com/vi/lcvw75UjzDg/hqdefault.jpg",
-      "duration": "PT5M49S",
-      "publishedAt": "2026-12-13T03:00:28Z",
-      "region": "VN"
-    },
-    {
       "id": "xMic80orLIc",
       "title": "CHẤN ĐỘNG! Ông Lão U70 Hát Đám Cưới – Bước Vào Đường Yêu | Bolero Buồn Thấm Từng Câu",
       "channelTitle": "ANH BA TRỨNG",
       "thumbnail": "https://i.ytimg.com/vi/xMic80orLIc/hqdefault.jpg",
       "duration": "PT5M57S",
       "publishedAt": "2026-12-24T12:30:08Z",
+      "region": "VN"
+    },
+    {
+      "id": "KIvToUOc2Tc",
+      "title": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
+      "channelTitle": "Sơn Tùng M-TP Official",
+      "thumbnail": "https://i.ytimg.com/vi/KIvToUOc2Tc/hqdefault.jpg",
+      "duration": "PT2M53S",
+      "publishedAt": "2026-12-03T13:00:06Z",
+      "region": "VN"
+    },
+    {
+      "id": "lcvw75UjzDg",
+      "title": "TRÁI TIM NÀY CŨNG ĐÃ LÀNH VẾT THƯƠNG - MAD LONG | Ca Sĩ Mặt Nạ - The Masked Singer Vietnam 2026",
+      "channelTitle": "Vie Channel - MUSIC",
+      "thumbnail": "https://i.ytimg.com/vi/lcvw75UjzDg/hqdefault.jpg",
+      "duration": "PT5M49S",
+      "publishedAt": "2026-12-13T03:00:28Z",
       "region": "VN"
     },
     {
@@ -2633,21 +2633,21 @@
       "region": "VN"
     },
     {
-      "id": "FgVyF-OdZVg",
-      "title": "MV TÌNH XA NGÀN LỐI-BOLERO TRỮ TÌNH BUỒN DA DIẾT-SÁNG TÁC ÁNH NHƯ-TRÌNH BÀY ÁNH NHƯ AI.",
-      "channelTitle": "Ca- Nhạc sĩ Ánh Như",
-      "thumbnail": "https://i.ytimg.com/vi/FgVyF-OdZVg/hqdefault.jpg",
-      "duration": "PT4M56S",
-      "publishedAt": "2026-12-02T11:30:09Z",
-      "region": "VN"
-    },
-    {
       "id": "VX_6k5Hwu2U",
       "title": "NEGAV - Anh Đã Xứng Đáng Với Em Chưa? (prod. by KADO) | OFFICIAL MUSIC VIDEO",
       "channelTitle": "Negav",
       "thumbnail": "https://i.ytimg.com/vi/VX_6k5Hwu2U/hqdefault.jpg",
       "duration": "PT4M13S",
       "publishedAt": "2026-12-17T13:00:11Z",
+      "region": "VN"
+    },
+    {
+      "id": "FgVyF-OdZVg",
+      "title": "MV TÌNH XA NGÀN LỐI-BOLERO TRỮ TÌNH BUỒN DA DIẾT-SÁNG TÁC ÁNH NHƯ-TRÌNH BÀY ÁNH NHƯ AI.",
+      "channelTitle": "Ca- Nhạc sĩ Ánh Như",
+      "thumbnail": "https://i.ytimg.com/vi/FgVyF-OdZVg/hqdefault.jpg",
+      "duration": "PT4M56S",
+      "publishedAt": "2026-12-02T11:30:09Z",
       "region": "VN"
     },
     {
@@ -2660,39 +2660,12 @@
       "region": "VN"
     },
     {
-      "id": "bKJHKgKvXtg",
-      "title": "Họ Nói Thương Em Remix (Bản Hot TikTok) - Lương Quý Tuấn | Họ Nói Sẽ Xây Lâu Đài Nơi Hành Trang...",
-      "channelTitle": "VuNhann Music",
-      "thumbnail": "https://i.ytimg.com/vi/bKJHKgKvXtg/hqdefault.jpg",
-      "duration": "PT3M41S",
-      "publishedAt": "2026-12-12T05:06:09Z",
-      "region": "VN"
-    },
-    {
-      "id": "hT9qx94GdqM",
-      "title": "Mở Lòng Vì Ai Remix (Hot Tiktok) Ca Sĩ Giấu Mặt Cover x Ben Remix | Đôi Mắt Em Không Thể Chối",
-      "channelTitle": "BEN REMIX",
-      "thumbnail": "https://i.ytimg.com/vi/hT9qx94GdqM/hqdefault.jpg",
-      "duration": "PT3M25S",
-      "publishedAt": "2026-11-27T09:00:20Z",
-      "region": "VN"
-    },
-    {
-      "id": "2vyquYUOpEQ",
-      "title": "HOA CHINH NỮ    - Nhạc Trữ Tình Bolero HAY NHẤT MỚI NHẤT Hiện Nay - - Nhạc Vàng Xưa Chọn Lọc",
-      "channelTitle": "Bolero 89",
-      "thumbnail": "https://i.ytimg.com/vi/2vyquYUOpEQ/hqdefault.jpg",
-      "duration": "PT6M20S",
-      "publishedAt": "2026-12-21T01:15:43Z",
-      "region": "VN"
-    },
-    {
-      "id": "YiVx-mr33Ao",
-      "title": "Ông Lão U70 Hát Giữa Chợ Tết – Tết Rồi Con Hãy Về Thôi | Sáng Tác Anh Ba Trứng",
-      "channelTitle": "ANH BA TRỨNG",
-      "thumbnail": "https://i.ytimg.com/vi/YiVx-mr33Ao/hqdefault.jpg",
-      "duration": "PT5M44S",
-      "publishedAt": "2026-12-23T12:30:09Z",
+      "id": "B1n_ejt4Y3U",
+      "title": "Disco Remix Thập Niên 90 | Nhạc Phối Mới Cực Cuốn | MIMI MŨI MĨM Dễ Thương có giọng hát trời phú...",
+      "channelTitle": "Băng Nhi Official",
+      "thumbnail": "https://i.ytimg.com/vi/B1n_ejt4Y3U/hqdefault.jpg",
+      "duration": "PT4M22S",
+      "publishedAt": "2026-12-25T10:45:16Z",
       "region": "VN"
     },
     {
@@ -2702,6 +2675,33 @@
       "thumbnail": "https://i.ytimg.com/vi/i2YzS34csfs/hqdefault.jpg",
       "duration": "PT6M9S",
       "publishedAt": "2026-12-20T11:06:14Z",
+      "region": "VN"
+    },
+    {
+      "id": "bKJHKgKvXtg",
+      "title": "Họ Nói Thương Em Remix (Bản Hot TikTok) - Lương Quý Tuấn | Họ Nói Sẽ Xây Lâu Đài Nơi Hành Trang...",
+      "channelTitle": "VuNhann Music",
+      "thumbnail": "https://i.ytimg.com/vi/bKJHKgKvXtg/hqdefault.jpg",
+      "duration": "PT3M41S",
+      "publishedAt": "2026-12-12T05:06:09Z",
+      "region": "VN"
+    },
+    {
+      "id": "sVdAbjsnIH4",
+      "title": "LK Nhạc BOLERO 5.0* ALBUM THANH NHÀN Toàn Bài Hay 👉 Nhạc Vàng Xưa Dễ Nghe - CỰC ÊM TAI CẢ XÓM PHÊ",
+      "channelTitle": "Đẳng Cấp Remix",
+      "thumbnail": "https://i.ytimg.com/vi/sVdAbjsnIH4/hqdefault.jpg",
+      "duration": "PT5M55S",
+      "publishedAt": "2026-12-22T22:00:37Z",
+      "region": "VN"
+    },
+    {
+      "id": "2vyquYUOpEQ",
+      "title": "HOA CHINH NỮ    - Nhạc Trữ Tình Bolero HAY NHẤT MỚI NHẤT Hiện Nay - - Nhạc Vàng Xưa Chọn Lọc",
+      "channelTitle": "Bolero 89",
+      "thumbnail": "https://i.ytimg.com/vi/2vyquYUOpEQ/hqdefault.jpg",
+      "duration": "PT6M20S",
+      "publishedAt": "2026-12-21T01:15:43Z",
       "region": "VN"
     },
     {
@@ -2741,15 +2741,6 @@
       "region": "PK"
     },
     {
-      "id": "FYJokr869HE",
-      "title": "Mohabbat Si Zamana Si (Visualizer Video) | Shahzad Ali | Paras Queen | New Punjabi Song 2027",
-      "channelTitle": "Shahzad Ali",
-      "thumbnail": "https://i.ytimg.com/vi/FYJokr869HE/hqdefault.jpg",
-      "duration": "PT3M10S",
-      "publishedAt": "2026-12-19T11:00:11Z",
-      "region": "PK"
-    },
-    {
       "id": "xHwS0PAuSCE",
       "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
       "channelTitle": "Chillout Official ",
@@ -2759,12 +2750,12 @@
       "region": "PK"
     },
     {
-      "id": "6YRw9qRc6mc",
-      "title": "Ali Walay Hazri Lagain | 13 Rajab New Manqabat 2027 | Farhan Ali Waris | Qasida 2027",
-      "channelTitle": "Farhan Ali Waris",
-      "thumbnail": "https://i.ytimg.com/vi/6YRw9qRc6mc/hqdefault.jpg",
-      "duration": "PT9M21S",
-      "publishedAt": "2026-12-17T12:00:07Z",
+      "id": "FYJokr869HE",
+      "title": "Mohabbat Si Zamana Si (Visualizer Video) | Shahzad Ali | Paras Queen | New Punjabi Song 2027",
+      "channelTitle": "Shahzad Ali",
+      "thumbnail": "https://i.ytimg.com/vi/FYJokr869HE/hqdefault.jpg",
+      "duration": "PT3M10S",
+      "publishedAt": "2026-12-19T11:00:11Z",
       "region": "PK"
     },
     {
@@ -2774,6 +2765,15 @@
       "thumbnail": "https://i.ytimg.com/vi/Q0al84LvHqg/hqdefault.jpg",
       "duration": "PT6M34S",
       "publishedAt": "2026-12-09T14:30:12Z",
+      "region": "PK"
+    },
+    {
+      "id": "6YRw9qRc6mc",
+      "title": "Ali Walay Hazri Lagain | 13 Rajab New Manqabat 2027 | Farhan Ali Waris | Qasida 2027",
+      "channelTitle": "Farhan Ali Waris",
+      "thumbnail": "https://i.ytimg.com/vi/6YRw9qRc6mc/hqdefault.jpg",
+      "duration": "PT9M21S",
+      "publishedAt": "2026-12-17T12:00:07Z",
       "region": "PK"
     },
     {
@@ -2795,15 +2795,6 @@
       "region": "PK"
     },
     {
-      "id": "Dog4cKZ-EXc",
-      "title": "SIDHU MOOSE WALA - PHANTOM FERRARI (MUSIC VIDEO) | Intense | New Punjabi Song 2026",
-      "channelTitle": "SagaHits",
-      "thumbnail": "https://i.ytimg.com/vi/Dog4cKZ-EXc/hqdefault.jpg",
-      "duration": "PT4M31S",
-      "publishedAt": "2026-12-19T11:30:09Z",
-      "region": "PK"
-    },
-    {
       "id": "_sZ0RW6YC_g",
       "title": "Qasim Da Sehra Qasida | Farhan Ali Waris | Manqabat 2027 | Rajab / Shaban",
       "channelTitle": "Farhan Ali Waris",
@@ -2813,12 +2804,12 @@
       "region": "PK"
     },
     {
-      "id": "Psm4nyy5Pjs",
-      "title": "Alfaaz - Mashup (Extended Version) | Tum Jo Aaye | Unki Tareef Mein Kahein Kya | Chillout Official",
-      "channelTitle": "Chillout Official ",
-      "thumbnail": "https://i.ytimg.com/vi/Psm4nyy5Pjs/hqdefault.jpg",
-      "duration": "PT5M21S",
-      "publishedAt": "2026-12-25T16:30:39Z",
+      "id": "Dog4cKZ-EXc",
+      "title": "SIDHU MOOSE WALA - PHANTOM FERRARI (MUSIC VIDEO) | Intense | New Punjabi Song 2026",
+      "channelTitle": "SagaHits",
+      "thumbnail": "https://i.ytimg.com/vi/Dog4cKZ-EXc/hqdefault.jpg",
+      "duration": "PT4M31S",
+      "publishedAt": "2026-12-19T11:30:09Z",
       "region": "PK"
     },
     {
@@ -2831,15 +2822,6 @@
       "region": "PK"
     },
     {
-      "id": "n7mqpQdTy3Q",
-      "title": "Akshay Kumar, Amyra Dastur | Kya Loge Tum 8K | B Praak, Jaani | Arvvindr S Khaira",
-      "channelTitle": "DM - Desi Melodies",
-      "thumbnail": "https://i.ytimg.com/vi/n7mqpQdTy3Q/hqdefault.jpg",
-      "duration": "PT3M53S",
-      "publishedAt": "2026-12-12T05:30:10Z",
-      "region": "PK"
-    },
-    {
       "id": "113i_R6bmzM",
       "title": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
       "channelTitle": "T-Series",
@@ -2849,12 +2831,21 @@
       "region": "PK"
     },
     {
-      "id": "4BKRm1YHPtI",
-      "title": "Meri Kul Kainat Ali Akbar a.s Qasida ll Ajar Shah Qawwal",
-      "channelTitle": "Ajar Shah",
-      "thumbnail": "https://i.ytimg.com/vi/4BKRm1YHPtI/hqdefault.jpg",
-      "duration": "PT5M5S",
-      "publishedAt": "2026-12-09T01:06:53Z",
+      "id": "bvrCgMea__s",
+      "title": "Alfaaz (Lyrics) | Emotional Song | Arafat Sany 99",
+      "channelTitle": "Arafat Sany ",
+      "thumbnail": "https://i.ytimg.com/vi/bvrCgMea__s/hqdefault.jpg",
+      "duration": "PT2M58S",
+      "publishedAt": "2026-12-20T16:33:36Z",
+      "region": "PK"
+    },
+    {
+      "id": "n7mqpQdTy3Q",
+      "title": "Akshay Kumar, Amyra Dastur | Kya Loge Tum 8K | B Praak, Jaani | Arvvindr S Khaira",
+      "channelTitle": "DM - Desi Melodies",
+      "thumbnail": "https://i.ytimg.com/vi/n7mqpQdTy3Q/hqdefault.jpg",
+      "duration": "PT3M53S",
+      "publishedAt": "2026-12-12T05:30:10Z",
       "region": "PK"
     },
     {
@@ -2867,21 +2858,30 @@
       "region": "PK"
     },
     {
+      "id": "4BKRm1YHPtI",
+      "title": "Meri Kul Kainat Ali Akbar a.s Qasida ll Ajar Shah Qawwal",
+      "channelTitle": "Ajar Shah",
+      "thumbnail": "https://i.ytimg.com/vi/4BKRm1YHPtI/hqdefault.jpg",
+      "duration": "PT5M5S",
+      "publishedAt": "2026-12-09T01:06:53Z",
+      "region": "PK"
+    },
+    {
+      "id": "OIHC5z_PBwM",
+      "title": "Lokan Do Do Yaar Banaye (Rola Pae Gaya) | Dubstep Fusion Cover",
+      "channelTitle": "Dastaan - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/OIHC5z_PBwM/hqdefault.jpg",
+      "duration": "PT5M56S",
+      "publishedAt": "2026-12-23T02:28:28Z",
+      "region": "PK"
+    },
+    {
       "id": "24W_EiPqUmY",
       "title": "Nazar Lagi Mashup | Goldie Sohel & Asees Kaur | Aesi Nazar Lagi Banke Zaher Lagi | VDJ Soul Karan",
       "channelTitle": "VDJ SOUL KARAN ",
       "thumbnail": "https://i.ytimg.com/vi/24W_EiPqUmY/hqdefault.jpg",
       "duration": "PT4M31S",
       "publishedAt": "2026-12-15T12:00:02Z",
-      "region": "PK"
-    },
-    {
-      "id": "bvrCgMea__s",
-      "title": "Alfaaz (Lyrics) | Emotional Song | Arafat Sany 99",
-      "channelTitle": "Arafat Sany ",
-      "thumbnail": "https://i.ytimg.com/vi/bvrCgMea__s/hqdefault.jpg",
-      "duration": "PT2M58S",
-      "publishedAt": "2026-12-20T16:33:36Z",
       "region": "PK"
     },
     {
@@ -2903,6 +2903,15 @@
       "region": "BD"
     },
     {
+      "id": "Z4iALm5kdFU",
+      "title": "প্রাণ বন্ধু ভুইলো না 💔 | Pran Bondhu Bhuilo Na | New Bangla Sad Song 2026 | Sufiyan Badsha",
+      "channelTitle": "Sufiyan Badsha",
+      "thumbnail": "https://i.ytimg.com/vi/Z4iALm5kdFU/hqdefault.jpg",
+      "duration": "PT5M21S",
+      "publishedAt": "2026-12-21T13:03:39Z",
+      "region": "BD"
+    },
+    {
       "id": "S8roghubOhU",
       "title": "যে গান শুনে কেঁদেছে হাজারো মানুষ 😭| নিজের চিন্তা নিজে কর Ver 2 |  Joynal Zain",
       "channelTitle": "Joynal Zain",
@@ -2918,15 +2927,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Q0al84LvHqg/hqdefault.jpg",
       "duration": "PT6M34S",
       "publishedAt": "2026-12-09T14:30:12Z",
-      "region": "BD"
-    },
-    {
-      "id": "Z4iALm5kdFU",
-      "title": "প্রাণ বন্ধু ভুইলো না 💔 | Pran Bondhu Bhuilo Na | New Bangla Sad Song 2026 | Sufiyan Badsha",
-      "channelTitle": "Sufiyan Badsha",
-      "thumbnail": "https://i.ytimg.com/vi/Z4iALm5kdFU/hqdefault.jpg",
-      "duration": "PT5M21S",
-      "publishedAt": "2026-12-21T13:03:39Z",
       "region": "BD"
     },
     {
@@ -2966,6 +2966,15 @@
       "region": "BD"
     },
     {
+      "id": "8su1EnLVe8c",
+      "title": "নিদয়া নিঠুর বন্ধুর দয়া মায়া নাই / Nidoiy Nithoro Bundho Daya Maya nai /MK Joy / Viral  Song 2026",
+      "channelTitle": "MK Joy OfficiaL",
+      "thumbnail": "https://i.ytimg.com/vi/8su1EnLVe8c/hqdefault.jpg",
+      "duration": "PT5M6S",
+      "publishedAt": "2026-12-17T09:00:38Z",
+      "region": "BD"
+    },
+    {
       "id": "2pIRdpQhvpU",
       "title": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar",
       "channelTitle": "T-Series",
@@ -2984,12 +2993,39 @@
       "region": "BD"
     },
     {
+      "id": "uP3zxC_5mSU",
+      "title": "স্বাদের পিরিত ভুইলো না গো 💔 | এতো নিষ্ঠুর হয়ে | নতুন বাংলা কষ্টের গান 2026 | Sufiyan Badsha",
+      "channelTitle": "Sufiyan Badsha",
+      "thumbnail": "https://i.ytimg.com/vi/uP3zxC_5mSU/hqdefault.jpg",
+      "duration": "PT5M26S",
+      "publishedAt": "2026-12-23T13:31:46Z",
+      "region": "BD"
+    },
+    {
       "id": "L3hRWgUGgvw",
       "title": "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
       "channelTitle": "Qinetic Music",
       "thumbnail": "https://i.ytimg.com/vi/L3hRWgUGgvw/hqdefault.jpg",
       "duration": "PT3M2S",
       "publishedAt": "2026-12-24T14:00:04Z",
+      "region": "BD"
+    },
+    {
+      "id": "unrCOPsPP7E",
+      "title": "Daddy Cool (KING Version)(Lyrical) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arijit,Boney M,Shilpa,Kumaar",
+      "channelTitle": "T-Series",
+      "thumbnail": "https://i.ytimg.com/vi/unrCOPsPP7E/hqdefault.jpg",
+      "duration": "PT3M20S",
+      "publishedAt": "2026-12-26T12:51:57Z",
+      "region": "BD"
+    },
+    {
+      "id": "113i_R6bmzM",
+      "title": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
+      "channelTitle": "T-Series",
+      "thumbnail": "https://i.ytimg.com/vi/113i_R6bmzM/hqdefault.jpg",
+      "duration": "PT5M17S",
+      "publishedAt": "2026-12-26T08:27:32Z",
       "region": "BD"
     },
     {
@@ -3011,57 +3047,21 @@
       "region": "BD"
     },
     {
+      "id": "rSX7cXtt2ZU",
+      "title": "Ei Brishty Veja Rate | 4K Ultra HD | এই বৃষ্টি ভেজা রাতে | Anju Ghosh & Wasim | Norom Gorom | Anupam",
+      "channelTitle": "Anupam Movie Songs",
+      "thumbnail": "https://i.ytimg.com/vi/rSX7cXtt2ZU/hqdefault.jpg",
+      "duration": "PT4M10S",
+      "publishedAt": "2026-12-26T09:00:12Z",
+      "region": "BD"
+    },
+    {
       "id": "lh9-djR9j3E",
       "title": "Sajan Tumse Pyar - Video Song | Udit Narayan, Alka Yagnik | Salman Khan, Sushmita Sen, Arshad Warsi",
       "channelTitle": "T-Series Bollywood Classics",
       "thumbnail": "https://i.ytimg.com/vi/lh9-djR9j3E/hqdefault.jpg",
       "duration": "PT3M59S",
       "publishedAt": "2026-12-02T05:30:09Z",
-      "region": "BD"
-    },
-    {
-      "id": "Psm4nyy5Pjs",
-      "title": "Alfaaz - Mashup (Extended Version) | Tum Jo Aaye | Unki Tareef Mein Kahein Kya | Chillout Official",
-      "channelTitle": "Chillout Official ",
-      "thumbnail": "https://i.ytimg.com/vi/Psm4nyy5Pjs/hqdefault.jpg",
-      "duration": "PT5M21S",
-      "publishedAt": "2026-12-25T16:30:39Z",
-      "region": "BD"
-    },
-    {
-      "id": "ZeWjWb6vWb8",
-      "title": "Yeh Ladka Hai Allah - 8K/4K Music Video | Shah Rukh Khan, Kajol | Udit Narayan, Alka Yagnik | K3G",
-      "channelTitle": "Sony Music India",
-      "thumbnail": "https://i.ytimg.com/vi/ZeWjWb6vWb8/hqdefault.jpg",
-      "duration": "PT5M31S",
-      "publishedAt": "2026-12-01T10:00:22Z",
-      "region": "BD"
-    },
-    {
-      "id": "113i_R6bmzM",
-      "title": "KING: Tu Mil Jaaye (Lyrical)|Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed Sheeran,Madhubanti,Kumaar",
-      "channelTitle": "T-Series",
-      "thumbnail": "https://i.ytimg.com/vi/113i_R6bmzM/hqdefault.jpg",
-      "duration": "PT5M17S",
-      "publishedAt": "2026-12-26T08:27:32Z",
-      "region": "BD"
-    },
-    {
-      "id": "2zPlHOpsdVU",
-      "title": "Suraj Hua Maddham - 8K/4K Music Video | Shah Rukh Khan, Kajol | Sonu Nigam, Alka Yagnik | K3G",
-      "channelTitle": "Sony Music India",
-      "thumbnail": "https://i.ytimg.com/vi/2zPlHOpsdVU/hqdefault.jpg",
-      "duration": "PT6M55S",
-      "publishedAt": "2026-12-03T11:30:11Z",
-      "region": "BD"
-    },
-    {
-      "id": "8su1EnLVe8c",
-      "title": "নিদয়া নিঠুর বন্ধুর দয়া মায়া নাই / Nidoiy Nithoro Bundho Daya Maya nai /MK Joy / Viral  Song 2026",
-      "channelTitle": "MK Joy OfficiaL",
-      "thumbnail": "https://i.ytimg.com/vi/8su1EnLVe8c/hqdefault.jpg",
-      "duration": "PT5M6S",
-      "publishedAt": "2026-12-17T09:00:38Z",
       "region": "BD"
     },
     {
@@ -3092,6 +3092,15 @@
       "region": "NG"
     },
     {
+      "id": "ApH9BhXaJrk",
+      "title": "Rema & Wizkid - Feel Alright",
+      "channelTitle": "Rema",
+      "thumbnail": "https://i.ytimg.com/vi/ApH9BhXaJrk/hqdefault.jpg",
+      "duration": "PT3M52S",
+      "publishedAt": "2026-12-26T15:00:09Z",
+      "region": "NG"
+    },
+    {
       "id": "-vjrBqk-dNo",
       "title": "Asake - Wa (Official Video)",
       "channelTitle": "AsakeVEVO",
@@ -3107,15 +3116,6 @@
       "thumbnail": "https://i.ytimg.com/vi/KPyn2DZ0S7Y/hqdefault.jpg",
       "duration": "PT3M5S",
       "publishedAt": "2026-12-18T08:51:08Z",
-      "region": "NG"
-    },
-    {
-      "id": "ApH9BhXaJrk",
-      "title": "Rema & Wizkid - Feel Alright",
-      "channelTitle": "Rema",
-      "thumbnail": "https://i.ytimg.com/vi/ApH9BhXaJrk/hqdefault.jpg",
-      "duration": "PT3M52S",
-      "publishedAt": "2026-12-26T15:00:09Z",
       "region": "NG"
     },
     {
@@ -3182,30 +3182,12 @@
       "region": "NG"
     },
     {
-      "id": "EiFrCzWnQz0",
-      "title": "EF Moon - Me Gan Gan(Official Lyric Video)",
-      "channelTitle": "EF Moon",
-      "thumbnail": "https://i.ytimg.com/vi/EiFrCzWnQz0/hqdefault.jpg",
-      "duration": "PT2M25S",
-      "publishedAt": "2026-11-25T19:00:09Z",
-      "region": "NG"
-    },
-    {
       "id": "69evmX9SQrc",
       "title": "Melissa",
       "channelTitle": "Double Gee2X - Topic",
       "thumbnail": "https://i.ytimg.com/vi/69evmX9SQrc/hqdefault.jpg",
       "duration": "PT2M37S",
       "publishedAt": "2026-12-21T23:27:01Z",
-      "region": "NG"
-    },
-    {
-      "id": "AfpUWUfbG_s",
-      "title": "December",
-      "channelTitle": "Kizz Daniel - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/AfpUWUfbG_s/hqdefault.jpg",
-      "duration": "PT2M",
-      "publishedAt": "2026-12-18T05:04:19Z",
       "region": "NG"
     },
     {
@@ -3218,6 +3200,24 @@
       "region": "NG"
     },
     {
+      "id": "AfpUWUfbG_s",
+      "title": "December",
+      "channelTitle": "Kizz Daniel - Topic",
+      "thumbnail": "https://i.ytimg.com/vi/AfpUWUfbG_s/hqdefault.jpg",
+      "duration": "PT2M",
+      "publishedAt": "2026-12-18T05:04:19Z",
+      "region": "NG"
+    },
+    {
+      "id": "EiFrCzWnQz0",
+      "title": "EF Moon - Me Gan Gan(Official Lyric Video)",
+      "channelTitle": "EF Moon",
+      "thumbnail": "https://i.ytimg.com/vi/EiFrCzWnQz0/hqdefault.jpg",
+      "duration": "PT2M25S",
+      "publishedAt": "2026-11-25T19:00:09Z",
+      "region": "NG"
+    },
+    {
       "id": "XtCIVebsuZs",
       "title": "KAMIKAZE",
       "channelTitle": "Highstarlavista - Topic",
@@ -3227,21 +3227,21 @@
       "region": "NG"
     },
     {
-      "id": "3M7usjf3UaE",
-      "title": "OMAH LAY - TAKE FT TIAKOLA (Official Visualizer)",
-      "channelTitle": "Omah Lay",
-      "thumbnail": "https://i.ytimg.com/vi/3M7usjf3UaE/hqdefault.jpg",
-      "duration": "PT2M26S",
-      "publishedAt": "2026-12-18T15:12:02Z",
-      "region": "NG"
-    },
-    {
       "id": "hRy972AO5Ow",
       "title": "Ire Visuals",
       "channelTitle": "Abefe",
       "thumbnail": "https://i.ytimg.com/vi/hRy972AO5Ow/hqdefault.jpg",
       "duration": "PT2M32S",
       "publishedAt": "2026-12-21T12:00:17Z",
+      "region": "NG"
+    },
+    {
+      "id": "3M7usjf3UaE",
+      "title": "OMAH LAY - TAKE FT TIAKOLA (Official Visualizer)",
+      "channelTitle": "Omah Lay",
+      "thumbnail": "https://i.ytimg.com/vi/3M7usjf3UaE/hqdefault.jpg",
+      "duration": "PT2M26S",
+      "publishedAt": "2026-12-18T15:12:02Z",
       "region": "NG"
     },
     {
@@ -3371,21 +3371,21 @@
       "region": "ZA"
     },
     {
-      "id": "d0KCmfCi4_k",
-      "title": "Optimist Music ZA, Focalistic & Sleazy - Magudzumela (Official Visualiser) feat Jauza814 & Djy Kp",
-      "channelTitle": "Optimist",
-      "thumbnail": "https://i.ytimg.com/vi/d0KCmfCi4_k/hqdefault.jpg",
-      "duration": "PT4M52S",
-      "publishedAt": "2026-12-11T16:15:45Z",
-      "region": "ZA"
-    },
-    {
       "id": "a619FTIglFo",
       "title": "Try Again Later (feat. Jikijiki)",
       "channelTitle": "uMhlakazi - Topic",
       "thumbnail": "https://i.ytimg.com/vi/a619FTIglFo/hqdefault.jpg",
       "duration": "PT4M53S",
       "publishedAt": "2026-12-16T03:53:46Z",
+      "region": "ZA"
+    },
+    {
+      "id": "d0KCmfCi4_k",
+      "title": "Optimist Music ZA, Focalistic & Sleazy - Magudzumela (Official Visualiser) feat Jauza814 & Djy Kp",
+      "channelTitle": "Optimist",
+      "thumbnail": "https://i.ytimg.com/vi/d0KCmfCi4_k/hqdefault.jpg",
+      "duration": "PT4M52S",
+      "publishedAt": "2026-12-11T16:15:45Z",
       "region": "ZA"
     },
     {
@@ -3416,12 +3416,12 @@
       "region": "ZA"
     },
     {
-      "id": "T_3uCIZzD2Q",
-      "title": "Mjolisi & Mawhoo - Kuphelele (Official Music Video)",
-      "channelTitle": "MjolisiVEVO",
-      "thumbnail": "https://i.ytimg.com/vi/T_3uCIZzD2Q/hqdefault.jpg",
-      "duration": "PT5M28S",
-      "publishedAt": "2026-12-09T22:00:31Z",
+      "id": "gLgRIIo-jBc",
+      "title": "Ezulwini Kulawula Wena",
+      "channelTitle": "MusicaAfrika",
+      "thumbnail": "https://i.ytimg.com/vi/gLgRIIo-jBc/hqdefault.jpg",
+      "duration": "PT4M52S",
+      "publishedAt": "2026-12-21T15:24:32Z",
       "region": "ZA"
     },
     {
@@ -3443,6 +3443,15 @@
       "region": "SA"
     },
     {
+      "id": "VLb-nl_7_W8",
+      "title": "آدم كينج واياد كينج - أخ وأخوه | Adam King & Eyad King - Akh W Akhoh | Official Music Video 2027",
+      "channelTitle": "دوما كينج - Doma Music",
+      "thumbnail": "https://i.ytimg.com/vi/VLb-nl_7_W8/hqdefault.jpg",
+      "duration": "PT2M26S",
+      "publishedAt": "2026-12-24T13:00:09Z",
+      "region": "SA"
+    },
+    {
       "id": "w_0FAW3mnvU",
       "title": "Ahlam - Ya Keif Tanshed | Queen of Chess Concert 2026  | أحلام  - يا كيف تنشد  (حفل كوين أوف تشيس )",
       "channelTitle": "Ahlam | أحلام",
@@ -3458,15 +3467,6 @@
       "thumbnail": "https://i.ytimg.com/vi/pjCJygUV4io/hqdefault.jpg",
       "duration": "PT5M10S",
       "publishedAt": "2026-12-16T20:59:25Z",
-      "region": "SA"
-    },
-    {
-      "id": "VLb-nl_7_W8",
-      "title": "آدم كينج واياد كينج - أخ وأخوه | Adam King & Eyad King - Akh W Akhoh | Official Music Video 2027",
-      "channelTitle": "دوما كينج - Doma Music",
-      "thumbnail": "https://i.ytimg.com/vi/VLb-nl_7_W8/hqdefault.jpg",
-      "duration": "PT2M26S",
-      "publishedAt": "2026-12-24T13:00:09Z",
       "region": "SA"
     },
     {
@@ -3506,15 +3506,6 @@
       "region": "SA"
     },
     {
-      "id": "-I6UlW4yr5U",
-      "title": "الجفراني - نشطبه نشطبه | عبدالله بن عايض بن ظبيه | 2027",
-      "channelTitle": "الجفراني - جابر بن هضبان | Al Jafrani",
-      "thumbnail": "https://i.ytimg.com/vi/-I6UlW4yr5U/hqdefault.jpg",
-      "duration": "PT7M38S",
-      "publishedAt": "2026-12-20T14:12:24Z",
-      "region": "SA"
-    },
-    {
       "id": "hYABlfacwpo",
       "title": "الجفراني - العزوه عتيبيه |  رجل الاعمال حامد سعود بن سمار | 2027",
       "channelTitle": "الجفراني - جابر بن هضبان | Al Jafrani",
@@ -3524,30 +3515,12 @@
       "region": "SA"
     },
     {
-      "id": "vpx3xSFXfSo",
-      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
-      "channelTitle": "Travis Scott",
-      "thumbnail": "https://i.ytimg.com/vi/vpx3xSFXfSo/hqdefault.jpg",
-      "duration": "PT5M23S",
-      "publishedAt": "2026-12-23T20:00:07Z",
-      "region": "SA"
-    },
-    {
-      "id": "H2xENQAZHRo",
-      "title": "Bessan Ismail - Sadouni (Official Music Video) | بيسان اسماعيل - صادوني",
-      "channelTitle": "Bessan Ismail Music",
-      "thumbnail": "https://i.ytimg.com/vi/H2xENQAZHRo/hqdefault.jpg",
-      "duration": "PT3M4S",
-      "publishedAt": "2026-12-19T15:00:09Z",
-      "region": "SA"
-    },
-    {
-      "id": "_ZWmgLkb4Y8",
-      "title": "رابح صقر - النصر بالقوة (حصريا) 2026",
-      "channelTitle": "رابح صقر | Rabeh Saqer",
-      "thumbnail": "https://i.ytimg.com/vi/_ZWmgLkb4Y8/hqdefault.jpg",
-      "duration": "PT3M27S",
-      "publishedAt": "2026-12-23T17:54:56Z",
+      "id": "-I6UlW4yr5U",
+      "title": "الجفراني - نشطبه نشطبه | عبدالله بن عايض بن ظبيه | 2027",
+      "channelTitle": "الجفراني - جابر بن هضبان | Al Jafrani",
+      "thumbnail": "https://i.ytimg.com/vi/-I6UlW4yr5U/hqdefault.jpg",
+      "duration": "PT7M38S",
+      "publishedAt": "2026-12-20T14:12:24Z",
       "region": "SA"
     },
     {
@@ -3560,21 +3533,48 @@
       "region": "SA"
     },
     {
-      "id": "IdF2Yn5XffE",
-      "title": "Oumaima Taleb - Abgha Theyaby | Official Music Video 2026 | أميمة طالب - أبغى ثيابي",
-      "channelTitle": "Rotana",
-      "thumbnail": "https://i.ytimg.com/vi/IdF2Yn5XffE/hqdefault.jpg",
-      "duration": "PT5M24S",
-      "publishedAt": "2026-12-15T14:11:17Z",
+      "id": "urFJuZwMqwc",
+      "title": "Chapa Chapa Chung Chung (Healthy Ice Cream Part 2) | Kids Songs | Momoral - Nursery Rhymes",
+      "channelTitle": "MoMoral - Nursery Rhymes",
+      "thumbnail": "https://i.ytimg.com/vi/urFJuZwMqwc/hqdefault.jpg",
+      "duration": "PT2M56S",
+      "publishedAt": "2026-12-27T05:41:35Z",
       "region": "SA"
     },
     {
-      "id": "XlAjp85jvrY",
-      "title": "Ramy Gamal - Dawara Awi El Ayam (Lyrics Video) | رامي جمال - دواره اوي الايام",
-      "channelTitle": "Ramy Gamal",
-      "thumbnail": "https://i.ytimg.com/vi/XlAjp85jvrY/hqdefault.jpg",
-      "duration": "PT3M54S",
-      "publishedAt": "2026-12-10T16:00:09Z",
+      "id": "vpx3xSFXfSo",
+      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+      "channelTitle": "Travis Scott",
+      "thumbnail": "https://i.ytimg.com/vi/vpx3xSFXfSo/hqdefault.jpg",
+      "duration": "PT5M23S",
+      "publishedAt": "2026-12-23T20:00:07Z",
+      "region": "SA"
+    },
+    {
+      "id": "FnY9pB8L7W8",
+      "title": "الجفراني 2027 - ياديسمبر || فهد فهاد بن جخدب ",
+      "channelTitle": "الجفراني - جابر بن هضبان | Al Jafrani",
+      "thumbnail": "https://i.ytimg.com/vi/FnY9pB8L7W8/hqdefault.jpg",
+      "duration": "PT12M23S",
+      "publishedAt": "2026-12-29T11:28:09Z",
+      "region": "SA"
+    },
+    {
+      "id": "H2xENQAZHRo",
+      "title": "Bessan Ismail - Sadouni (Official Music Video) | بيسان اسماعيل - صادوني",
+      "channelTitle": "Bessan Ismail Music",
+      "thumbnail": "https://i.ytimg.com/vi/H2xENQAZHRo/hqdefault.jpg",
+      "duration": "PT3M4S",
+      "publishedAt": "2026-12-19T15:00:09Z",
+      "region": "SA"
+    },
+    {
+      "id": "NIZWhCMFcNc",
+      "title": "Louay nana & Nabeel Aladeeb (Official Video, 2027) نبيل الاديب و لؤي نانا  - اجيت ابالي",
+      "channelTitle": "Nabeel Aladeeb - نبيل الاديب",
+      "thumbnail": "https://i.ytimg.com/vi/NIZWhCMFcNc/hqdefault.jpg",
+      "duration": "PT4M4S",
+      "publishedAt": "2026-12-26T14:53:37Z",
       "region": "SA"
     },
     {
@@ -3587,21 +3587,21 @@
       "region": "SA"
     },
     {
-      "id": "lIe8RO0xPoE",
-      "title": "أنا بعشقك",
-      "channelTitle": "Nostalgia Tarab - Topic",
-      "thumbnail": "https://i.ytimg.com/vi/lIe8RO0xPoE/hqdefault.jpg",
-      "duration": "PT2M45S",
-      "publishedAt": "2026-12-16T10:54:11Z",
+      "id": "Vf-WdBjPmnw",
+      "title": "Don Omar - Danza Kuduro Remix",
+      "channelTitle": "Mohib Beats",
+      "thumbnail": "https://i.ytimg.com/vi/Vf-WdBjPmnw/hqdefault.jpg",
+      "duration": "PT5M18S",
+      "publishedAt": "2026-12-06T15:00:24Z",
       "region": "SA"
     },
     {
-      "id": "xHwS0PAuSCE",
-      "title": "Alfaaz - Mashup (Extended Version) | Ishq Sufiyana | Unki Tareef Mein Kahein Kya | Chillout Official",
-      "channelTitle": "Chillout Official ",
-      "thumbnail": "https://i.ytimg.com/vi/xHwS0PAuSCE/hqdefault.jpg",
-      "duration": "PT5M9S",
-      "publishedAt": "2026-12-11T17:00:25Z",
+      "id": "_ZWmgLkb4Y8",
+      "title": "رابح صقر - النصر بالقوة (حصريا) 2026",
+      "channelTitle": "رابح صقر | Rabeh Saqer",
+      "thumbnail": "https://i.ytimg.com/vi/_ZWmgLkb4Y8/hqdefault.jpg",
+      "duration": "PT3M27S",
+      "publishedAt": "2026-12-23T17:54:56Z",
       "region": "SA"
     }
   ]
